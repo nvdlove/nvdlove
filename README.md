@@ -7,13 +7,11 @@
 <h1 align="center">nvdlove</h1>
 
 <p align="center">
-  <code>systems // automation // infrastructure // reverse engineering</code>
+  <code>systems engineering // automation // reverse engineering // infrastructure</code>
 </p>
 
 <p align="center">
   <a href="https://nvd.lol/">nvd.lol</a>
-  &nbsp;•&nbsp;
-  <a href="https://stats.bh/">stats.bh</a>
   &nbsp;•&nbsp;
   <a href="https://bhboost.com/">bhboost.com</a>
 </p>
@@ -24,58 +22,64 @@
 [identity]
 handle = "nvdlove"
 alias = "phantom"
-role = "builder / operator"
+role = "systems engineer / builder / operator"
 state = "active"
 presence = "observing"
-ecosystem = [ "nvd.lol", "stats.bh", "bhboost.com" ]
+ecosystem = [ "nvd.lol", "bhboost.com" ]
 
 [focus]
-primary = "systems architecture"
-secondary = "automation"
-operations = "web platforms & infrastructure"
+primary = "systems engineering"
+secondary = "automation & infrastructure"
 research = "reverse engineering"
-objective = "build systems that stay fast, scalable, and autonomous"
+objective = "build fast, resilient systems with as little manual friction as possible"
 
 [stack]
 languages = [
-    "C#",
     "C++",
     "Rust",
+    "C#",
     "Python",
+    "PowerShell",
     "Node.js",
     "Lua"
 ]
 
 systems = [
     "Windows",
+    "Win32",
     "APIs",
     "automation",
-    "distributed services",
-    "backend infrastructure"
+    "backend services",
+    "distributed systems",
+    "developer infrastructure"
 ]
 
 [domains]
 specialties = [
-    "backend automation",
-    "high-performance systems",
-    "API architecture",
+    "Windows systems engineering",
     "reverse engineering",
-    "Windows internals",
-    "web infrastructure",
+    "automation",
+    "developer tooling",
+    "backend infrastructure",
+    "API architecture",
+    "high-performance systems",
     "data tooling",
-    "developer tooling"
+    "runtime analysis"
 ]
 
 [infrastructure]
-endpoint = "armed"
-status = "online"
-observing = true
+state = "online"
 automation = true
+observing = true
 
 public_nodes = [
     "https://nvd.lol/",
-    "https://stats.bh/",
     "https://bhboost.com/"
 ]
 
-services = 3
+services = 2
+```
+
+<p align="center">
+  <sub>build // observe // automate // repeat</sub>
+</p>
