@@ -1,83 +1,66 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="358" viewBox="0 0 860 358" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace">
   <defs>
-    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
-      <rect width="4" height="1" fill="#000000" opacity="0.28"/>
-    </pattern>
-    <radialGradient id="vig" cx="0.5" cy="0.42" r="0.85">
-      <stop offset="0.55" stop-color="#07050c" stop-opacity="0"/>
-      <stop offset="1" stop-color="#07050c" stop-opacity="0.6"/>
-    </radialGradient>
-    <clipPath id="cardClip0"><rect x="0" y="0" width="0" height="132"><animate attributeName="width" from="0" to="398" dur="18s" begin="0s" repeatCount="indefinite"/></rect></clipPath>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000000" opacity="0.28"/></pattern>
+    <radialGradient id="vig" cx="0.5" cy="0.42" r="0.85"><stop offset="0.55" stop-color="#07050c" stop-opacity="0"/><stop offset="1" stop-color="#07050c" stop-opacity="0.6"/></radialGradient>
   </defs>
   <rect width="860" height="358" fill="#07050c"/>
-
   <text x="22" y="34" fill="#ff3bd4" font-size="12" font-weight="bold">// ARSENAL</text>
-  <text x="838" y="34" fill="#6a607e" font-size="11" text-anchor="end">LIVE TELEMETRY · 2026-12-30</text>
-
-  <!-- brawlhalla-dumper -->
+  <text x="838" y="34" fill="#6a607e" font-size="11" text-anchor="end">LIVE TELEMETRY</text>
   <g transform="translate(22,58)">
     <rect width="398" height="132" fill="#0d0917" stroke="#221837" rx="6"/>
     <rect width="398" height="2.5" fill="#dea584" rx="1"/>
     <rect x="14" y="26" width="2" height="26" fill="#ff3bd4"/>
-    <text x="30" y="47" fill="#f0ebf7" font-size="16" font-weight="bold" textLength="278">brawlhalla-dumper</text>
+    <text x="30" y="47" fill="#f0ebf7" font-size="16" font-weight="bold" textLength="163">brawlhalla-dumper</text>
     <g fill="#f0ebf7" font-size="12">
       <text x="378" y="44" text-anchor="end">★ 12</text>
-      <animate attributeName="opacity" values="1;0.5;1" dur="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.5;1" dur="2.6s" begin="0.0s" repeatCount="indefinite"/>
     </g>
-    <text x="24" y="70" fill="#b0a8c4" font-size="11" textLength="350">Read-only Brawlhalla runtime dumper and</text>
-    <text x="24" y="87.5" fill="#b0a8c4" font-size="11" textLength="335">self-healing semantic CE exporter; streams</text>
-    <text x="24" y="105" fill="#b0a8c4" font-size="11" textLength="252">typed fields straight into Cheat Engine.</text>
+    <text x="24" y="70" fill="#b0a8c4" font-size="11" textLength="338">Read-only Brawlhalla runtime dumper and self-</text>
+    <text x="24" y="87.5" fill="#b0a8c4" font-size="11" textLength="300">healing semantic CE exporter for offline</text>
+    <text x="24" y="105" fill="#b0a8c4" font-size="11" textLength="330">research, training, and reverse engineering.</text>
     <circle cx="26" cy="116" r="3" fill="#dea584"/>
     <text x="36" y="120" fill="#a79fb8" font-size="10">Rust</text>
     <text x="374" y="120" fill="#6a607e" font-size="10" text-anchor="end">pushed 2026-11-27</text>
   </g>
-
-  <!-- Brawlhalla-ELO-Generator -->
   <g transform="translate(440,58)">
     <rect width="398" height="132" fill="#0d0917" stroke="#221837" rx="6"/>
     <rect width="398" height="2.5" fill="#5ec269" rx="1"/>
     <rect x="14" y="26" width="2" height="26" fill="#ff3bd4"/>
-    <text x="30" y="47" fill="#f0ebf7" font-size="16" font-weight="bold" textLength="297">Brawlhalla-ELO-Generator</text>
+    <text x="30" y="47" fill="#f0ebf7" font-size="16" font-weight="bold" textLength="230">Brawlhalla-ELO-Generator</text>
     <g fill="#f0ebf7" font-size="12">
       <text x="378" y="44" text-anchor="end">★ 1</text>
       <animate attributeName="opacity" values="1;0.5;1" dur="2.6s" begin="0.6s" repeatCount="indefinite"/>
     </g>
-    <text x="24" y="70" fill="#b0a8c4" font-size="11" textLength="338">Generates ranked ELO telemetry from raw</text>
-    <text x="24" y="87.5" fill="#b0a8c4" font-size="11" textLength="322">match captures; batch-scores accounts and</text>
-    <text x="24" y="105" fill="#b0a8c4" font-size="11" textLength="275">emits an annotated leaderboard ledger.</text>
+    <text x="24" y="70" fill="#b0a8c4" font-size="11" textLength="352">this is what i used to hit 3400 lol btw it does</text>
+    <text x="24" y="87.5" fill="#b0a8c4" font-size="11" textLength="120">not work no more</text>
     <circle cx="26" cy="116" r="3" fill="#5ec269"/>
     <text x="36" y="120" fill="#a79fb8" font-size="10">C#</text>
     <text x="374" y="120" fill="#6a607e" font-size="10" text-anchor="end">pushed 2026-08-21</text>
   </g>
-
-  <!-- proxyforge -->
   <g transform="translate(22,206)">
     <rect width="398" height="132" fill="#0d0917" stroke="#221837" rx="6"/>
     <rect width="398" height="2.5" fill="#dea584" rx="1"/>
     <rect x="14" y="26" width="2" height="26" fill="#ff3bd4"/>
-    <text x="30" y="47" fill="#f0ebf7" font-size="16" font-weight="bold" textLength="134">proxyforge</text>
-    <text x="24" y="70" fill="#b0a8c4" font-size="11" textLength="345">Rotating residential proxy pool manager with</text>
-    <text x="24" y="87.5" fill="#b0a8c4" font-size="11" textLength="348">health-scored endpoints, sticky sessions, and</text>
-    <text x="24" y="105" fill="#b0a8c4" font-size="11" textLength="265">per-request identity burn on failure.</text>
+    <text x="30" y="47" fill="#f0ebf7" font-size="16" font-weight="bold" textLength="96">proxyforge</text>
+    <text x="24" y="70" fill="#b0a8c4" font-size="11" textLength="338">Harvest public proxies, verify them with real</text>
+    <text x="24" y="87.5" fill="#b0a8c4" font-size="11" textLength="352">HTTPS checks, and serve them through a rotating</text>
+    <text x="24" y="105" fill="#b0a8c4" font-size="11" textLength="308">local bridge. Rust + tokio, single static</text>
     <circle cx="26" cy="116" r="3" fill="#dea584"/>
     <text x="36" y="120" fill="#a79fb8" font-size="10">Rust</text>
     <text x="374" y="120" fill="#6a607e" font-size="10" text-anchor="end">pushed 2026-11-27</text>
   </g>
-
-  <!-- sovereign-swarm -->
   <g transform="translate(440,206)">
     <rect width="398" height="132" fill="#0d0917" stroke="#221837" rx="6"/>
     <rect width="398" height="2.5" fill="#dea584" rx="1"/>
     <rect x="14" y="26" width="2" height="26" fill="#ff3bd4"/>
-    <text x="30" y="47" fill="#f0ebf7" font-size="16" font-weight="bold" textLength="163">sovereign-swarm</text>
-    <text x="24" y="70" fill="#b0a8c4" font-size="11" textLength="340">Self-organizing worker swarm: nodes join,</text>
-    <text x="24" y="87.5" fill="#b0a8c4" font-size="11" textLength="347">elect a sovereign, split work by capability,</text>
-    <text x="24" y="105" fill="#b0a8c4" font-size="11" textLength="271">and heal the mesh when a node falls dark.</text>
+    <text x="30" y="47" fill="#f0ebf7" font-size="16" font-weight="bold" textLength="144">sovereign-swarm</text>
+    <text x="24" y="70" fill="#b0a8c4" font-size="11" textLength="338">Windows engine for parallel coding subagents:</text>
+    <text x="24" y="87.5" fill="#b0a8c4" font-size="11" textLength="345">DAG plans on a bounded worker pool, Job Object</text>
+    <text x="24" y="105" fill="#b0a8c4" font-size="11" textLength="322">sandboxing, git worktrees and an MCP server</text>
     <circle cx="26" cy="116" r="3" fill="#dea584"/>
     <text x="36" y="120" fill="#a79fb8" font-size="10">Rust</text>
     <text x="374" y="120" fill="#6a607e" font-size="10" text-anchor="end">pushed 2026-11-26</text>
   </g>
-
   <rect width="860" height="358" fill="url(#scan)" pointer-events="none"/>
   <rect width="860" height="358" fill="url(#vig)" pointer-events="none"/>
   <rect x="0.5" y="0.5" width="859" height="357" fill="none" stroke="#261b3b" rx="8"/>
