@@ -29,16 +29,15 @@ ROWS_Y = 58
 DESC_W = 48
 DESC_LINES = 3
 
-BG = "#060608"
-CARD_BG = "#0c0c10"
-BORDER = "#1e1e24"
-CARD_BORDER = "#1c1c23"
-WHITE = "#ececf2"
-MUTED = "#9a9aa6"
-DIM = "#5e5e69"
-RED = "#ff2f45"
-CYAN = "#2df2ff"
-BODY = "#a9a9b4"
+BG = "#07050c"
+CARD_BG = "#0d0917"
+BORDER = "#261b3b"
+CARD_BORDER = "#221837"
+WHITE = "#f0ebf7"
+MUTED = "#a79fb8"
+DIM = "#6a607e"
+ACCENT = "#ff3bd4"
+BODY = "#b0a8c4"
 FONT = "'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace"
 
 LANG_COLORS = {
@@ -127,10 +126,10 @@ def render(repos: list[dict]) -> str:
     # header
     out.append(
         f'  <text x="{PAD}" y="32" font-family="{FONT}" font-size="14" font-weight="700" letter-spacing="1.5">'
-        f'<tspan fill="{RED}">//</tspan><tspan fill="{WHITE}"> ARSENAL</tspan></text>'
+        f'<tspan fill="{ACCENT}">//</tspan><tspan fill="{WHITE}"> ARSENAL</tspan></text>'
     )
     out.append(
-        f'  <circle cx="{W - PAD - 3}" cy="27" r="3" fill="{RED}">'
+        f'  <circle cx="{W - PAD - 3}" cy="27" r="3" fill="{ACCENT}">'
         f'<animate attributeName="opacity" values="1;0.2" keyTimes="0;0.5" dur="1.6s" '
         f'calcMode="discrete" repeatCount="indefinite"/></circle>'
     )
@@ -159,13 +158,13 @@ def render(repos: list[dict]) -> str:
             f'stroke="{CARD_BORDER}" stroke-width="1"/>'
         )
         # accent tick on top-left of card
-        out.append(f'    <rect x="0" y="18" width="2" height="26" rx="1" fill="{RED}"/>')
+        out.append(f'    <rect x="0" y="18" width="2" height="26" rx="1" fill="{ACCENT}"/>')
         name_w = len(name) * 9.6
         out.append(
             f'    <text x="18" y="30" font-family="{FONT}" font-size="16" font-weight="700" '
             f'fill="{WHITE}" textLength="{name_w:.1f}" lengthAdjust="spacing">{escape(name)}</text>'
         )
-        star_fill = RED if stars > 0 else DIM
+        star_fill = ACCENT if stars > 0 else DIM
         star_num = WHITE if stars > 0 else MUTED
         out.append(
             f'    <text x="{CARD_W - 18}" y="29" text-anchor="end" font-family="{FONT}" font-size="13" '

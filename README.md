@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="sigil.svg" width="860" alt="crescent moon cradling a watching eye">
+  <img src="sigil.svg" width="860" alt="crescent moon cradling a crimson watching eye inside a violet summoning ring">
 </p>
 
 <p align="center">
@@ -105,7 +105,7 @@ services = 2
 </details>
 
 <p align="center">
-  <img src="sigil.svg" width="860" alt="crescent moon cradling a watching eye">
+  <img src="sigil.svg" width="860" alt="crescent moon cradling a crimson watching eye inside a violet summoning ring">
 </p>
 
 <p align="center">
