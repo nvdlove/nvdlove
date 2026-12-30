@@ -21,7 +21,7 @@
     <g transform="translate(448.5,19)"><rect x="0" y="-4.50" width="3" height="9.00" rx="1.5" fill="#5d5d68"><animate attributeName="height" values="9.00;16.20;5.04;9.00" dur="1.49s" repeatCount="indefinite"/><animate attributeName="y" values="-4.50;-8.10;-2.52;-4.50" dur="1.49s" repeatCount="indefinite"/></rect></g>
   </g>
   <text x="838" y="24" text-anchor="end" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="12" letter-spacing="1.2">
-    <tspan fill="#d6d6df" font-weight="700">PHANTOM ONLINE</tspan><tspan fill="#ff2f45">  ·  </tspan><tspan fill="#9a9aa6">2 NODES</tspan>
+    <tspan fill="#d6d6df" font-weight="700">PHANTOM ONLINE</tspan><tspan fill="#ff2f45">  ·  </tspan><tspan fill="#9a9aa6">THE VOID IS LISTENING</tspan>
   </text>
   <rect width="860" height="38" fill="url(#scan)"/>
   <rect x="0.5" y="0.5" width="859" height="37" rx="9.5" fill="none" stroke="#1e1e24" stroke-width="1"/>

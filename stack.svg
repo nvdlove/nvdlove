@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="54" viewBox="0 0 860 54" role="img" aria-label="stack: Rust, C++, C#, Python, PowerShell, Node.js, Lua">
-  <title>stack</title>
-  <defs><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#ffffff" opacity="0.022"/></pattern></defs>
-  <rect width="860" height="54" rx="10" fill="#060608"/>
-  <rect x="0.5" y="0.5" width="859" height="53" rx="9.5" fill="none" stroke="#1e1e24" stroke-width="1"/>
-  <text x="429" y="33" text-anchor="middle" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="13" font-weight="700" letter-spacing="1.8"><tspan fill="#d6d6e0">Rust</tspan><tspan fill="#ff2f45"> · </tspan><tspan fill="#d6d6e0">C++</tspan><tspan fill="#ff2f45"> · </tspan><tspan fill="#d6d6e0">C#</tspan><tspan fill="#ff2f45"> · </tspan><tspan fill="#d6d6e0">Python</tspan><tspan fill="#ff2f45"> · </tspan><tspan fill="#d6d6e0">PowerShell</tspan><tspan fill="#ff2f45"> · </tspan><tspan fill="#d6d6e0">Node.js</tspan><tspan fill="#ff2f45"> · </tspan><tspan fill="#d6d6e0">Lua</tspan></text>
-  <rect width="860" height="54" fill="url(#scan)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="46" viewBox="0 0 860 46" role="img" aria-label="FAMILIARS: Rust, C++, C#, Python, PowerShell, Node.js, Lua">
+  <title>familiars</title>
+  <defs><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#ffffff" opacity="0.025"/></pattern></defs>
+  <rect width="860" height="46" rx="10" fill="#060608"/>
+  <text x="22" y="28" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="12" font-weight="700" letter-spacing="1.4"><tspan fill="#ff2f45">//</tspan><tspan fill="#ececf2"> FAMILIARS</tspan></text>
+  <text x="838" y="28" text-anchor="end" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="12" font-weight="700" letter-spacing="1.2"><tspan fill="#d6d6e0">Rust</tspan><tspan fill="#ff2f45"> · </tspan><tspan fill="#d6d6e0">C++</tspan><tspan fill="#ff2f45"> · </tspan><tspan fill="#d6d6e0">C#</tspan><tspan fill="#ff2f45"> · </tspan><tspan fill="#d6d6e0">Python</tspan><tspan fill="#ff2f45"> · </tspan><tspan fill="#d6d6e0">PowerShell</tspan><tspan fill="#ff2f45"> · </tspan><tspan fill="#d6d6e0">Node.js</tspan><tspan fill="#ff2f45"> · </tspan><tspan fill="#d6d6e0">Lua</tspan></text>
+  <rect width="860" height="46" fill="url(#scan)"/>
+  <rect x="0.5" y="0.5" width="859" height="45" rx="9.5" fill="none" stroke="#1e1e24" stroke-width="1"/>
 </svg>

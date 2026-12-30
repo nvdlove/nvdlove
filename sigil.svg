@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="48" viewBox="0 0 860 48" role="img" aria-label="crescent moon cradling a watching eye">
+  <title>sigil</title>
+  <defs>
+    <linearGradient id="fadeL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2a2a33" stop-opacity="0"/>
+      <stop offset="1" stop-color="#3b3b48"/>
+    </linearGradient>
+    <linearGradient id="fadeR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3b3b48"/>
+      <stop offset="1" stop-color="#2a2a33" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="irisG" cx="50%" cy="42%" r="60%">
+      <stop offset="0" stop-color="#ffb3bc"/>
+      <stop offset="0.45" stop-color="#ff3b52"/>
+      <stop offset="1" stop-color="#c40f27"/>
+    </radialGradient>
+    <mask id="mCres" maskContentUnits="userSpaceOnUse">
+      <circle cx="0" cy="0" r="11.5" fill="#ffffff"/>
+      <circle cx="5.2" cy="-0.6" r="10.4" fill="#000000"/>
+    </mask>
+  </defs>
+  <rect x="0" y="23.5" width="384" height="1" fill="url(#fadeL)"/>
+  <rect x="476" y="23.5" width="384" height="1" fill="url(#fadeR)"/>
+  <g transform="translate(430,24)">
+   <g transform="scale(1.15)">
+    <!-- slow orbit of broken ash -->
+    <circle r="18" fill="none" stroke="#34343f" stroke-width="1" stroke-dasharray="1.5 4.5">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="48s" repeatCount="indefinite"/>
+    </circle>
+    <!-- crescent with glitch fringe -->
+    <g mask="url(#mCres)">
+      <rect x="-13" y="-13" width="26" height="26" fill="#ff2f45" opacity="0.6" transform="translate(-1.1,0)"/>
+      <rect x="-13" y="-13" width="26" height="26" fill="#2df2ff" opacity="0.55" transform="translate(1.1,0)"/>
+      <rect x="-13" y="-13" width="26" height="26" fill="#a6a6b5"/>
+    </g>
+    <!-- the eye in the hollow -->
+    <g transform="translate(4.4,0.3)">
+      <g>
+        <animateTransform attributeName="transform" type="scale" values="1 1;1 1;1 0.08;1 1;1 1" keyTimes="0;0.80;0.835;0.87;1" dur="7s" repeatCount="indefinite"/>
+        <path d="M -5.6,0 C -3.2,-3.9 3.2,-3.9 5.6,0 C 3.2,3.9 -3.2,3.9 -5.6,0 Z" fill="#08080c" stroke="#b9b9c6" stroke-width="0.9" stroke-linejoin="round"/>
+        <circle cx="0" cy="0" r="3.5" fill="#ff2f45" opacity="0.25"/>
+        <circle cx="0" cy="0" r="2.6" fill="url(#irisG)"/>
+        <ellipse cx="0" cy="0" rx="0.9" ry="2.35" fill="#06060a"/>
+        <circle cx="-0.9" cy="-0.9" r="0.5" fill="#ffe3e6" opacity="0.9"/>
+      </g>
+    </g>
+   </g>
+  </g>
+</svg>

@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="rail.svg" width="860" alt="TRANSMISSION 001 — PHANTOM ONLINE — 2 NODES">
+  <img src="rail.svg" width="860" alt="TRANSMISSION 001 — PHANTOM ONLINE — THE VOID IS LISTENING">
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="divider.svg" width="860" alt="">
+  <img src="sigil.svg" width="860" alt="crescent moon cradling a watching eye">
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <img src="stack.svg" width="860" alt="stack: Rust, C++, C#, Python, PowerShell, Node.js, Lua">
+  <img src="stack.svg" width="860" alt="FAMILIARS: Rust, C++, C#, Python, PowerShell, Node.js, Lua">
 </p>
 
 <p align="center">
@@ -105,9 +105,9 @@ services = 2
 </details>
 
 <p align="center">
-  <img src="divider.svg" width="860" alt="">
+  <img src="sigil.svg" width="860" alt="crescent moon cradling a watching eye">
 </p>
 
 <p align="center">
-  <sub>build // observe // automate // repeat.</sub>
+  <sub>build // observe // automate // corrupt // repeat.</sub>
 </p>
