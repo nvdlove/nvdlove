@@ -1,113 +1,71 @@
-<p align="center">
-  <a href="https://nvd.lol/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="nvd-dark.gif">
-      <source media="(prefers-color-scheme: light)" srcset="nvd.gif">
-      <img src="nvd.gif" width="500" alt="nvdlove">
-    </picture>
-  </a>
-</p>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./nvd-dark.gif">
+    <img src="./nvd.gif" alt="nvd" width="400">
+  </picture>
+</div>
 
-<p align="center">
-  <img src="rail.svg" width="860" alt="TRANSMISSION 001 — PHANTOM ONLINE — THE VOID IS LISTENING">
-</p>
-
-<p align="center">
-  <img src="boot.svg" width="860" alt="phantom@void terminal — identity boot sequence">
-</p>
-
-<p align="center">
-  <img src="sigil.svg" width="860" alt="crescent moon cradling a crimson watching eye inside a violet summoning ring">
-</p>
-
-<p align="center">
-  <a href="https://github.com/nvdlove?tab=repositories">
-    <img src="arsenal.svg" width="860" alt="arsenal — live repository telemetry">
-  </a>
-</p>
-
-<p align="center">
-  <img src="stack.svg" width="860" alt="FAMILIARS: Rust, C++, C#, Python, PowerShell, Node.js, Lua">
-</p>
-
-<p align="center">
-  <a href="https://nvd.lol/"><code>❯ open nvd.lol</code></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://bhboost.com/"><code>❯ open bhboost.com</code></a>
-</p>
-
-<details>
-<summary><sub><code>▸ cat /etc/phantom.ini</code></sub></summary>
 <br>
 
+<div align="center">
+  <img src="./rail.svg" alt="transmission" width="860">
+</div>
+
+<div align="center">
+  <img src="./boot.svg" alt="phantom@void" width="860">
+</div>
+
+<div align="center">
+  <img src="./sigil.svg" alt="a broken glowing halo, tilted and floating alone in the void" width="860">
+</div>
+
+<div align="center">
+  <a href="https://github.com/nvdlove?tab=repositories">
+    <img src="./arsenal.svg" alt="arsenal" width="860">
+  </a>
+</div>
+
+<div align="center">
+  <a href="https://nvd.lol">
+    <img src="./nodes.svg" alt="nodes" width="860">
+  </a>
+</div>
+
+<div align="center">
+  <img src="./stack.svg" alt="familiars" width="860">
+</div>
+
+<br>
+
+```
+❯ open nvd.lol
+❯ open bhboost.com
+```
+
+<br>
+
+<details>
+<summary>phantom.ini</summary>
+
 ```ini
-[identity]
-handle = "nvdlove"
-alias = "phantom"
-role = "systems engineer / builder / operator"
-state = "active"
-presence = "observing"
-ecosystem = [ "nvd.lol", "bhboost.com" ]
-
-[focus]
-primary = "systems engineering"
-secondary = "automation & infrastructure"
-research = "reverse engineering"
-objective = "build fast, resilient systems with as little manual friction as possible"
-
-[stack]
-languages = [
-    "C++",
-    "Rust",
-    "C#",
-    "Python",
-    "PowerShell",
-    "Node.js",
-    "Lua"
-]
-
-systems = [
-    "Windows",
-    "Win32",
-    "APIs",
-    "automation",
-    "backend services",
-    "distributed systems",
-    "developer infrastructure"
-]
-
-[domains]
-specialties = [
-    "Windows systems engineering",
-    "reverse engineering",
-    "automation",
-    "developer tooling",
-    "backend infrastructure",
-    "API architecture",
-    "high-performance systems",
-    "data tooling",
-    "runtime analysis"
-]
-
-[infrastructure]
-state = "online"
-automation = true
-observing = true
-
-public_nodes = [
-    "https://nvd.lol/",
-    "https://bhboost.com/"
-]
-
-services = 2
+[phantom]
+name        = nvd
+class       = systems engineer / builder / operator
+alignment   = void
+status      = online
+nodes       = nvd.lol, bhboost.com
+familiar    = rust, c++, c#, python, powershell, node.js, lua
+rule        = build // observe // automate // corrupt // repeat
 ```
 
 </details>
 
-<p align="center">
-  <img src="sigil.svg" width="860" alt="crescent moon cradling a crimson watching eye inside a violet summoning ring">
-</p>
+<br>
 
-<p align="center">
-  <sub>build // observe // automate // corrupt // repeat.</sub>
-</p>
+<div align="center">
+  <img src="./sigil.svg" alt="a broken glowing halo, tilted and floating alone in the void" width="860">
+</div>
+
+<div align="center">
+  <sub>build // observe // automate // corrupt // repeat</sub>
+</div>

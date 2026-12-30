@@ -1,108 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="378" viewBox="0 0 860 378" role="img" aria-label="phantom terminal boot sequence">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="430" viewBox="0 0 860 430" role="img" aria-label="phantom@void terminal — boot sequence with the watching eye">
   <title>phantom@void: ~/covenant</title>
   <defs>
-    <clipPath id="frame"><rect x="0" y="0" width="860" height="378" rx="12"/></clipPath>
-    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
-      <rect width="4" height="1" fill="#ffffff" opacity="0.028"/>
-    </pattern>
-    <radialGradient id="vig" cx="50%" cy="45%" r="75%">
-      <stop offset="60%" stop-color="#000000" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0.55"/>
-    </radialGradient>
-    <filter id="eyeGlow" x="-250%" y="-250%" width="600%" height="600%">
-      <feGaussianBlur stdDeviation="2.4"/>
-    </filter>
-    <clipPath id="clip0">
-      <rect x="32" y="55" width="0" height="22">
-        <animate attributeName="width" values="0.00;0.00;9.00;18.00;27.00;36.00;45.00;54.00;63.00;72.00;0.00" keyTimes="0.00000;0.03667;0.04000;0.04333;0.04667;0.05000;0.05333;0.05667;0.06000;0.06333;0.99667" dur="15.0s" calcMode="discrete" repeatCount="indefinite"/>
-      </rect>
-    </clipPath>
-    <clipPath id="clip1">
-      <rect x="32" y="109" width="0" height="22">
-        <animate attributeName="width" values="0.00;0.00;9.00;18.00;27.00;36.00;45.00;54.00;63.00;72.00;81.00;90.00;99.00;108.00;117.00;126.00;135.00;144.00;153.00;162.00;171.00;0.00" keyTimes="0.00000;0.08533;0.08867;0.09200;0.09533;0.09867;0.10200;0.10533;0.10867;0.11200;0.11533;0.11867;0.12200;0.12533;0.12867;0.13200;0.13533;0.13867;0.14200;0.14533;0.14867;0.99667" dur="15.0s" calcMode="discrete" repeatCount="indefinite"/>
-      </rect>
-    </clipPath>
-    <clipPath id="clip2">
-      <rect x="32" y="163" width="0" height="22">
-        <animate attributeName="width" values="0.00;0.00;9.00;18.00;27.00;36.00;45.00;54.00;63.00;72.00;81.00;90.00;99.00;108.00;117.00;126.00;135.00;144.00;0.00" keyTimes="0.00000;0.17067;0.17400;0.17733;0.18067;0.18400;0.18733;0.19067;0.19400;0.19733;0.20067;0.20400;0.20733;0.21067;0.21400;0.21733;0.22067;0.22400;0.99667" dur="15.0s" calcMode="discrete" repeatCount="indefinite"/>
-      </rect>
-    </clipPath>
-    <clipPath id="clip3">
-      <rect x="32" y="217" width="0" height="22">
-        <animate attributeName="width" values="0.00;0.00;9.00;18.00;27.00;36.00;45.00;54.00;63.00;72.00;81.00;90.00;99.00;108.00;117.00;126.00;135.00;144.00;153.00;162.00;171.00;180.00;189.00;198.00;207.00;216.00;225.00;234.00;0.00" keyTimes="0.00000;0.24600;0.24933;0.25267;0.25600;0.25933;0.26267;0.26600;0.26933;0.27267;0.27600;0.27933;0.28267;0.28600;0.28933;0.29267;0.29600;0.29933;0.30267;0.30600;0.30933;0.31267;0.31600;0.31933;0.32267;0.32600;0.32933;0.33267;0.99667" dur="15.0s" calcMode="discrete" repeatCount="indefinite"/>
-      </rect>
-    </clipPath>
-    <clipPath id="clip4">
-      <rect x="32" y="271" width="0" height="22">
-        <animate attributeName="width" values="0.00;0.00;9.00;18.00;27.00;36.00;45.00;54.00;63.00;72.00;81.00;90.00;99.00;108.00;117.00;126.00;135.00;144.00;153.00;162.00;171.00;0.00" keyTimes="0.00000;0.35467;0.35800;0.36133;0.36467;0.36800;0.37133;0.37467;0.37800;0.38133;0.38467;0.38800;0.39133;0.39467;0.39800;0.40133;0.40467;0.40800;0.41133;0.41467;0.41800;0.99667" dur="15.0s" calcMode="discrete" repeatCount="indefinite"/>
-      </rect>
-    </clipPath>
+    <clipPath id="frame"><rect x="0" y="0" width="860" height="430" rx="12"/></clipPath>
+    <clipPath id="clip0"><rect x="32" y="55" width="0" height="22"><animate attributeName="width" values="0;0;9;18;27;36;45;54;63;72;81;90;99;108;117;126;135;144;153;162;171;180;189;198;207;216;225;234;243;252;261;270;279;0" keyTimes="0;0.04;0.04333;0.04667;0.05;0.05333;0.05667;0.06;0.06333;0.06667;0.07;0.07333;0.07667;0.08;0.08333;0.08667;0.09;0.09333;0.09667;0.1;0.10333;0.10667;0.11;0.11333;0.11667;0.12;0.12333;0.12667;0.13;0.13333;0.13667;0.14;0.14333;1" dur="18s" calcMode="discrete" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="clip1"><rect x="32" y="102" width="0" height="22"><animate attributeName="width" values="0;0;9;18;27;36;45;54;63;72;0" keyTimes="0;0.18;0.18333;0.18667;0.19;0.19333;0.19667;0.2;0.20333;0.20667;1" dur="18s" calcMode="discrete" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="clip2"><rect x="32" y="173" width="0" height="22"><animate attributeName="width" values="0;0;9;18;27;36;45;54;63;72;81;90;99;108;117;126;135;144;153;162;171;0" keyTimes="0;0.24;0.24333;0.24667;0.25;0.25333;0.25667;0.26;0.26333;0.26667;0.27;0.27333;0.27667;0.28;0.28333;0.28667;0.29;0.29333;0.29667;0.3;0.30333;1" dur="18s" calcMode="discrete" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="clip3"><rect x="32" y="244" width="0" height="22"><animate attributeName="width" values="0;0;9;18;27;36;45;54;63;72;81;90;99;108;117;126;135;144;0" keyTimes="0;0.34667;0.35;0.35333;0.35667;0.36;0.36333;0.36667;0.37;0.37333;0.37667;0.38;0.38333;0.38667;0.39;0.39333;0.39667;0.4;1" dur="18s" calcMode="discrete" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="clip4"><rect x="32" y="315" width="0" height="22"><animate attributeName="width" values="0;0;9;18;27;36;45;54;63;72;81;90;99;108;117;126;135;144;153;162;171;180;189;198;207;216;225;234;0" keyTimes="0;0.44333;0.44667;0.45;0.45333;0.45667;0.46;0.46333;0.46667;0.47;0.47333;0.47667;0.48;0.48333;0.48667;0.49;0.49333;0.49667;0.5;0.50333;0.50667;0.51;0.51333;0.51667;0.52;0.52333;0.52667;0.53;1" dur="18s" calcMode="discrete" repeatCount="indefinite"/></rect></clipPath>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#ffffff" opacity="0.028"/></pattern>
+    <radialGradient id="vig" cx="50%" cy="45%" r="75%"><stop offset="60%" stop-color="#000000" stop-opacity="0"/><stop offset="100%" stop-color="#000000" stop-opacity="0.55"/></radialGradient>
+    <radialGradient id="irisG" cx="50%" cy="42%" r="60%"><stop offset="0" stop-color="#ffc2c8"/><stop offset="0.45" stop-color="#ff2b45"/><stop offset="1" stop-color="#b00d26"/></radialGradient>
+    <radialGradient id="emblemGlow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ff2b45" stop-opacity="0.16"/><stop offset="100%" stop-color="#ff2b45" stop-opacity="0"/></radialGradient>
+    <linearGradient id="laserG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff3bd4" stop-opacity="0"/><stop offset="0.5" stop-color="#ff3bd4" stop-opacity="0.85"/><stop offset="1" stop-color="#ff3bd4" stop-opacity="0"/></linearGradient>
+    <filter id="eyeGlow" x="-250%" y="-250%" width="600%" height="600%"><feGaussianBlur stdDeviation="2.4"/></filter>
+    <mask id="mCresB" maskContentUnits="userSpaceOnUse"><circle cx="0" cy="0" r="30" fill="#ffffff"/><circle cx="13.5" cy="-1.8" r="27" fill="#000000"/></mask>
   </defs>
   <g clip-path="url(#frame)">
-    <rect width="860" height="378" fill="#07050c"/>
-    <!-- header -->
+    <rect width="860" height="430" fill="#07050c"/>
     <rect width="860" height="36" fill="#0d0917"/>
     <rect y="36" width="860" height="1" fill="#261b3b"/>
     <circle cx="24" cy="18" r="5" fill="#ff3bd4"/>
     <circle cx="44" cy="18" r="5" fill="#43434e"/>
     <circle cx="64" cy="18" r="5" fill="#27272f"/>
-    <text x="430" y="23" text-anchor="middle" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="13" font-weight="700" letter-spacing="0.5">
-      <tspan x="428.6" y="23" fill="#ff3bd4" opacity="0.75">phantom@void: ~/covenant</tspan>
-      <tspan x="431.4" y="23" fill="#a970ff" opacity="0.65">phantom@void: ~/covenant</tspan>
-      <tspan x="430" y="23" fill="#cdcdd7">phantom@void: ~/covenant</tspan>
-    </text>
-    <circle cx="788" cy="18" r="3.5" fill="#ff3bd4">
-      <animate attributeName="opacity" values="1;0.15" keyTimes="0;0.5" dur="1.4s" calcMode="discrete" repeatCount="indefinite"/>
-    </circle>
+    <text x="430" y="23" text-anchor="middle" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="13" font-weight="700" letter-spacing="0.5"><tspan x="428.6" y="23" fill="#ff3bd4" opacity="0.75">phantom@void: ~/covenant</tspan><tspan x="431.4" y="23" fill="#a970ff" opacity="0.65">phantom@void: ~/covenant</tspan><tspan x="430" y="23" fill="#cdcdd7">phantom@void: ~/covenant</tspan></text>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;0.85;0;0;0.55;0;0" keyTimes="0;0.31;0.315;0.32;0.72;0.725;0.73;1" dur="9s" repeatCount="indefinite"/><text x="433" y="24" text-anchor="middle" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="13" font-weight="700" fill="#ff3bd4">phantom@void: ~/covenant</text><text x="427" y="24" text-anchor="middle" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="13" font-weight="700" fill="#ff2b45">phantom@void: ~/covenant</text></g>
+    <circle cx="788" cy="18" r="3.5" fill="#ff3bd4"><animate attributeName="opacity" values="1;0.15" keyTimes="0;0.5" dur="1.4s" calcMode="discrete" repeatCount="indefinite"/></circle>
     <text x="832" y="22" text-anchor="end" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="12" fill="#a79fb8" letter-spacing="1.5">LIVE</text>
-    <g clip-path="url(#clip0)">
-      <text x="32" y="70" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="72.0" lengthAdjust="spacing"><tspan fill="#ff3bd4" font-weight="700">❯</tspan><tspan fill="#e9e3f3" font-weight="700"> whoami</tspan></text>
-    </g>
-    <g clip-path="url(#clip1)">
-      <text x="32" y="124" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="171.0" lengthAdjust="spacing"><tspan fill="#ff3bd4" font-weight="700">❯</tspan><tspan fill="#e9e3f3" font-weight="700"> cat /etc/identity</tspan></text>
-    </g>
-    <g clip-path="url(#clip2)">
-      <text x="32" y="178" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="144.0" lengthAdjust="spacing"><tspan fill="#ff3bd4" font-weight="700">❯</tspan><tspan fill="#e9e3f3" font-weight="700"> cat /etc/focus</tspan></text>
-    </g>
-    <g clip-path="url(#clip3)">
-      <text x="32" y="232" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="234.0" lengthAdjust="spacing"><tspan fill="#ff3bd4" font-weight="700">❯</tspan><tspan fill="#e9e3f3" font-weight="700"> systemctl status phantom</tspan></text>
-    </g>
-    <g clip-path="url(#clip4)">
-      <text x="32" y="286" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="171.0" lengthAdjust="spacing"><tspan fill="#ff3bd4" font-weight="700">❯</tspan><tspan fill="#e9e3f3" font-weight="700"> cat /etc/covenant</tspan></text>
-    </g>
-    <text x="50" y="94" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="63.0" lengthAdjust="spacing" opacity="0"><tspan fill="#f0ebf7" font-weight="700">phantom</tspan>
-      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.00000;0.07400;0.08400;0.94000;0.96333;1.00000" dur="15.0s" repeatCount="indefinite"/>
-    </text>
-    <text x="50" y="148" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="432.0" lengthAdjust="spacing" opacity="0"><tspan fill="#f0ebf7" font-weight="700">nvdlove</tspan><tspan fill="#b0a8c4" font-weight="400"> :: systems engineer / builder / operator</tspan>
-      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.00000;0.15933;0.16933;0.94000;0.96333;1.00000" dur="15.0s" repeatCount="indefinite"/>
-    </text>
-    <text x="50" y="202" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="639.0" lengthAdjust="spacing" opacity="0"><tspan fill="#b0a8c4" font-weight="400">systems engineering</tspan><tspan fill="#ff3bd4" font-weight="700"> · </tspan><tspan fill="#b0a8c4" font-weight="400">automation</tspan><tspan fill="#ff3bd4" font-weight="700"> · </tspan><tspan fill="#b0a8c4" font-weight="400">reverse engineering</tspan><tspan fill="#ff3bd4" font-weight="700"> · </tspan><tspan fill="#b0a8c4" font-weight="400">infrastructure</tspan>
-      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.00000;0.23467;0.24467;0.94000;0.96333;1.00000" dur="15.0s" repeatCount="indefinite"/>
-    </text>
-    <text x="50" y="256" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="315.0" lengthAdjust="spacing" opacity="0"><tspan fill="#a970ff" font-weight="700">●</tspan><tspan fill="#f0ebf7" font-weight="400"> online</tspan><tspan fill="#ff3bd4" font-weight="700"> · </tspan><tspan fill="#b0a8c4" font-weight="400">observing</tspan><tspan fill="#ff3bd4" font-weight="700"> · </tspan><tspan fill="#b0a8c4" font-weight="400">2 nodes live</tspan>
-      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.00000;0.34333;0.35333;0.94000;0.96333;1.00000" dur="15.0s" repeatCount="indefinite"/>
-    </text>
-    <text x="50" y="310" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="198.0" lengthAdjust="spacing" opacity="0"><tspan fill="#f0ebf7" font-weight="700">nvd</tspan><tspan fill="#b0a8c4" font-weight="400"> holds the </tspan><tspan fill="#f0ebf7" font-weight="700">covenant</tspan>
-      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.00000;0.42867;0.43867;0.94000;0.96333;1.00000" dur="15.0s" repeatCount="indefinite"/>
-    </text>
-    <g opacity="0">
-      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.00000;0.44000;0.44800;0.94000;0.96333;1.00000" dur="15.0s" repeatCount="indefinite"/>
-      <text x="32" y="340" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" font-weight="700" fill="#ff3bd4">❯</text>
-      <rect x="50" y="326" width="9" height="18" fill="#f0ebf7">
-        <animate attributeName="opacity" values="1;0" keyTimes="0;0.5" dur="0.9s" calcMode="discrete" repeatCount="indefinite"/>
-      </rect>
-    </g>
-    <g opacity="0">
-      <animate attributeName="opacity" values="0;0;1;1;0.06;1;1;0;0" keyTimes="0.00000;0.49333;0.52667;0.66667;0.67200;0.67733;0.94000;0.96333;1.00000" dur="15.0s" repeatCount="indefinite"/>
-      <g filter="url(#eyeGlow)" opacity="0.65">
-        <ellipse cx="776" cy="308" rx="7.5" ry="2.6" fill="#ff3bd4" transform="rotate(-10 776 308)"/>
-        <ellipse cx="800" cy="308" rx="7.5" ry="2.6" fill="#ff3bd4" transform="rotate(10 800 308)"/>
+    <g clip-path="url(#clip0)"><text x="32" y="70" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="279.0" lengthAdjust="spacing"><tspan fill="#a970ff" font-weight="700">[ok]</tspan><tspan fill="#6a607e"> phantom-core v2.6.6 loaded</tspan></text></g>
+    <g clip-path="url(#clip1)"><text x="32" y="117" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="72.0" lengthAdjust="spacing"><tspan fill="#ff3bd4" font-weight="700">❯</tspan><tspan fill="#e9e3f3" font-weight="700"> whoami</tspan></text></g>
+    <g clip-path="url(#clip2)"><text x="32" y="188" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="171.0" lengthAdjust="spacing"><tspan fill="#ff3bd4" font-weight="700">❯</tspan><tspan fill="#e9e3f3" font-weight="700"> cat /etc/identity</tspan></text></g>
+    <g clip-path="url(#clip3)"><text x="32" y="259" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="144.0" lengthAdjust="spacing"><tspan fill="#ff3bd4" font-weight="700">❯</tspan><tspan fill="#e9e3f3" font-weight="700"> cat /etc/focus</tspan></text></g>
+    <g clip-path="url(#clip4)"><text x="32" y="330" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="234.0" lengthAdjust="spacing"><tspan fill="#ff3bd4" font-weight="700">❯</tspan><tspan fill="#e9e3f3" font-weight="700"> systemctl status phantom</tspan></text></g>
+    <text x="50" y="94" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="63.0" lengthAdjust="spacing" opacity="0"><tspan fill="#f0ebf7" font-weight="700">phantom</tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.22;0.23;0.94;0.965;1" dur="18s" repeatCount="indefinite"/></text>
+    <text x="50" y="212" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="432.0" lengthAdjust="spacing" opacity="0"><tspan fill="#f0ebf7" font-weight="700">nvdlove</tspan><tspan fill="#b0a8c4"> :: systems engineer / builder / operator</tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.32;0.33;0.94;0.965;1" dur="18s" repeatCount="indefinite"/></text>
+    <text x="50" y="283" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="639.0" lengthAdjust="spacing" opacity="0"><tspan fill="#b0a8c4">systems engineering</tspan><tspan fill="#ff3bd4" font-weight="700"> · </tspan><tspan fill="#b0a8c4">automation</tspan><tspan fill="#ff3bd4" font-weight="700"> · </tspan><tspan fill="#b0a8c4">reverse engineering</tspan><tspan fill="#ff3bd4" font-weight="700"> · </tspan><tspan fill="#b0a8c4">infrastructure</tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.42;0.43;0.94;0.965;1" dur="18s" repeatCount="indefinite"/></text>
+    <text x="50" y="354" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="315.0" lengthAdjust="spacing" opacity="0"><tspan fill="#a970ff" font-weight="700">●</tspan><tspan fill="#f0ebf7"> online</tspan><tspan fill="#ff3bd4" font-weight="700"> · </tspan><tspan fill="#b0a8c4">observing</tspan><tspan fill="#ff3bd4" font-weight="700"> · </tspan><tspan fill="#b0a8c4">2 nodes live</tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.55;0.56;0.94;0.965;1" dur="18s" repeatCount="indefinite"/></text>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.57;0.58;0.94;0.965;1" dur="18s" repeatCount="indefinite"/><text x="32" y="389" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" font-weight="700" fill="#ff3bd4">❯</text><rect x="50" y="375" width="9" height="18" fill="#f0ebf7"><animate attributeName="opacity" values="1;0" keyTimes="0;0.5" dur="0.9s" calcMode="discrete" repeatCount="indefinite"/></rect></g>
+    <circle cx="690" cy="190" r="96" fill="url(#emblemGlow)"/>
+    <g transform="translate(690,190)">
+      <g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/><circle cx="0" cy="-78" r="2.2" fill="#ff3bd4"/></g>
+      <g><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="21s" repeatCount="indefinite"/><circle cx="0" cy="-78" r="1.6" fill="#a970ff"/></g>
+      <circle r="78" fill="none" stroke="#9b5cff" stroke-width="1" stroke-dasharray="2 5" opacity="0.9"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="40s" repeatCount="indefinite"/></circle>
+      <g><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="60s" repeatCount="indefinite"/>
+        <g transform="rotate(0)"><line x1="0" y1="-65" x2="0" y2="-59" stroke="#7a3fe0" stroke-width="1.4"/></g>
+        <g transform="rotate(30)"><line x1="0" y1="-65" x2="0" y2="-59" stroke="#7a3fe0" stroke-width="1.4"/></g>
+        <g transform="rotate(60)"><line x1="0" y1="-65" x2="0" y2="-59" stroke="#7a3fe0" stroke-width="1.4"/></g>
+        <g transform="rotate(90)"><line x1="0" y1="-65" x2="0" y2="-59" stroke="#7a3fe0" stroke-width="1.4"/></g>
+        <g transform="rotate(120)"><line x1="0" y1="-65" x2="0" y2="-59" stroke="#7a3fe0" stroke-width="1.4"/></g>
+        <g transform="rotate(150)"><line x1="0" y1="-65" x2="0" y2="-59" stroke="#7a3fe0" stroke-width="1.4"/></g>
+        <g transform="rotate(180)"><line x1="0" y1="-65" x2="0" y2="-59" stroke="#7a3fe0" stroke-width="1.4"/></g>
+        <g transform="rotate(210)"><line x1="0" y1="-65" x2="0" y2="-59" stroke="#7a3fe0" stroke-width="1.4"/></g>
+        <g transform="rotate(240)"><line x1="0" y1="-65" x2="0" y2="-59" stroke="#7a3fe0" stroke-width="1.4"/></g>
+        <g transform="rotate(270)"><line x1="0" y1="-65" x2="0" y2="-59" stroke="#7a3fe0" stroke-width="1.4"/></g>
+        <g transform="rotate(300)"><line x1="0" y1="-65" x2="0" y2="-59" stroke="#7a3fe0" stroke-width="1.4"/></g>
+        <g transform="rotate(330)"><line x1="0" y1="-65" x2="0" y2="-59" stroke="#7a3fe0" stroke-width="1.4"/></g>
       </g>
-      <ellipse cx="776" cy="308" rx="7" ry="2.3" fill="#ff2b45" transform="rotate(-10 776 308)"/>
-      <ellipse cx="800" cy="308" rx="7" ry="2.3" fill="#ff2b45" transform="rotate(10 800 308)"/>
+      <circle r="53" fill="none" stroke="#a970ff" stroke-width="0.9" stroke-dasharray="10 6" opacity="0.8"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/></circle>
+      <g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/><circle cx="0" cy="-53" r="1.8" fill="#f0ebf7"/></g>
+      <g mask="url(#mCresB)">
+        <rect x="-34" y="-34" width="68" height="68" fill="#ff3bd4" opacity="0.62" transform="translate(-2.9,0)"/>
+        <rect x="-34" y="-34" width="68" height="68" fill="#a970ff" opacity="0.58" transform="translate(2.9,0)"/>
+        <rect x="-34" y="-34" width="68" height="68" fill="#b6aec9"/>
+      </g>
+      <g transform="translate(11.5,0.9)">
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="1 1;1 1;1 0.06;1 1;1 1" keyTimes="0;0.80;0.835;0.87;1" dur="7s" repeatCount="indefinite"/>
+          <path d="M -15.1,0 C -8.6,-10.5 8.6,-10.5 15.1,0 C 8.6,10.5 -8.6,10.5 -15.1,0 Z" fill="#0a0810" stroke="#cfc6e0" stroke-width="1.2" stroke-linejoin="round"/>
+          <circle cx="0" cy="0" r="9.5" fill="#ff2b45" opacity="0.3" filter="url(#eyeGlow)"/>
+          <circle cx="0" cy="0" r="7" fill="url(#irisG)"/>
+          <ellipse cx="0" cy="0" rx="2.4" ry="6.3" fill="#08060c"/>
+          <circle cx="-2.4" cy="-2.4" r="1.3" fill="#ffe3e6" opacity="0.9"/>
+        </g>
+      </g>
     </g>
-    <rect width="860" height="378" fill="url(#scan)"/>
-    <rect width="860" height="378" fill="url(#vig)"/>
-    <rect x="0.5" y="0.5" width="859" height="377" rx="11.5" fill="none" stroke="#261b3b" stroke-width="1"/>
+    <rect x="606" y="118" width="168" height="1.6" fill="url(#laserG)"><animate attributeName="y" values="118;262;118" keyTimes="0;0.5;1" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.8;0.8;0" keyTimes="0;0.08;0.92;1" dur="6s" repeatCount="indefinite"/></rect>
+    <rect width="860" height="430" fill="url(#scan)"/>
+    <rect width="860" height="430" fill="url(#vig)"/>
+    <rect y="402" width="860" height="28" fill="#0d0917"/>
+    <rect y="402" width="860" height="1" fill="#261b3b"/>
+    <circle cx="36" cy="416" r="3" fill="#ff2b45"><animate attributeName="opacity" values="1;0.15" keyTimes="0;0.5" dur="1.4s" calcMode="discrete" repeatCount="indefinite"/></circle>
+    <text x="48" y="420" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" letter-spacing="1"><tspan fill="#a970ff" font-weight="700">LISTENING</tspan><tspan fill="#6a607e"> ▸ nvd.lol · bhboost.com</tspan></text>
+    <text x="828" y="420" text-anchor="end" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" fill="#6a607e" letter-spacing="1">VOID 100% · HALO STOLEN · UPTIME ∞</text>
   </g>
+  <rect x="0.5" y="0.5" width="859" height="429" rx="11.5" fill="none" stroke="#261b3b" stroke-width="1"/>
 </svg>

@@ -3,7 +3,23 @@
   <defs><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#ffffff" opacity="0.025"/></pattern></defs>
   <rect width="860" height="46" rx="10" fill="#07050c"/>
   <text x="22" y="28" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="12" font-weight="700" letter-spacing="1.4"><tspan fill="#ff3bd4">//</tspan><tspan fill="#f0ebf7"> FAMILIARS</tspan></text>
-  <text x="838" y="28" text-anchor="end" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="12" font-weight="700" letter-spacing="1.2"><tspan fill="#e3dcef">Rust</tspan><tspan fill="#ff3bd4"> · </tspan><tspan fill="#e3dcef">C++</tspan><tspan fill="#ff3bd4"> · </tspan><tspan fill="#e3dcef">C#</tspan><tspan fill="#ff3bd4"> · </tspan><tspan fill="#e3dcef">Python</tspan><tspan fill="#ff3bd4"> · </tspan><tspan fill="#e3dcef">PowerShell</tspan><tspan fill="#ff3bd4"> · </tspan><tspan fill="#e3dcef">Node.js</tspan><tspan fill="#ff3bd4"> · </tspan><tspan fill="#e3dcef">Lua</tspan></text>
+  <g font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="12.5" font-weight="700">
+    <circle cx="170" cy="23" r="4.5" fill="#dea584"><animate attributeName="opacity" values="1;0.4;1" dur="2.4s" begin="0s" repeatCount="indefinite"/></circle>
+    <text x="182" y="27.5" fill="#e3dcef">Rust</text>
+    <circle cx="240" cy="23" r="4.5" fill="#f06292"><animate attributeName="opacity" values="1;0.4;1" dur="2.4s" begin="0.35s" repeatCount="indefinite"/></circle>
+    <text x="252" y="27.5" fill="#e3dcef">C++</text>
+    <circle cx="308" cy="23" r="4.5" fill="#5ec269"><animate attributeName="opacity" values="1;0.4;1" dur="2.4s" begin="0.7s" repeatCount="indefinite"/></circle>
+    <text x="320" y="27.5" fill="#e3dcef">C#</text>
+    <circle cx="370" cy="23" r="4.5" fill="#5a9fd4"><animate attributeName="opacity" values="1;0.4;1" dur="2.4s" begin="1.05s" repeatCount="indefinite"/></circle>
+    <text x="382" y="27.5" fill="#e3dcef">Python</text>
+    <circle cx="462" cy="23" r="4.5" fill="#6fa8dc"><animate attributeName="opacity" values="1;0.4;1" dur="2.4s" begin="1.4s" repeatCount="indefinite"/></circle>
+    <text x="474" y="27.5" fill="#e3dcef">PowerShell</text>
+    <circle cx="584" cy="23" r="4.5" fill="#8cc84b"><animate attributeName="opacity" values="1;0.4;1" dur="2.4s" begin="1.75s" repeatCount="indefinite"/></circle>
+    <text x="596" y="27.5" fill="#e3dcef">Node.js</text>
+    <circle cx="684" cy="23" r="4.5" fill="#4aa3ff"><animate attributeName="opacity" values="1;0.4;1" dur="2.4s" begin="2.1s" repeatCount="indefinite"/></circle>
+    <text x="696" y="27.5" fill="#e3dcef">Lua</text>
+  </g>
+  <text x="838" y="28" text-anchor="end" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" fill="#6a607e" letter-spacing="1.4">7 BOUND</text>
   <rect width="860" height="46" fill="url(#scan)"/>
   <rect x="0.5" y="0.5" width="859" height="45" rx="9.5" fill="none" stroke="#261b3b" stroke-width="1"/>
 </svg>

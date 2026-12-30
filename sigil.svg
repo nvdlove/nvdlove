@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="52" viewBox="0 0 860 52" role="img" aria-label="crescent moon cradling a crimson watching eye inside a violet summoning ring">
-  <title>sigil</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="52" viewBox="0 0 860 52" role="img" aria-label="a broken silver halo, tilted and glowing violet, floating alone in the void">
+  <title>sigil — the stolen halo, broken</title>
   <defs>
     <linearGradient id="fadeL" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#3a2a55" stop-opacity="0"/>
@@ -9,43 +9,49 @@
       <stop offset="0" stop-color="#4d386e"/>
       <stop offset="1" stop-color="#3a2a55" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="irisG" cx="50%" cy="42%" r="60%">
-      <stop offset="0" stop-color="#ffc2c8"/>
-      <stop offset="0.45" stop-color="#ff2b45"/>
-      <stop offset="1" stop-color="#b00d26"/>
+    <linearGradient id="haloSilver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2edfa"/>
+      <stop offset="0.5" stop-color="#c3b8de"/>
+      <stop offset="1" stop-color="#8f83b8"/>
+    </linearGradient>
+    <radialGradient id="haloAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#a970ff" stop-opacity="0.22"/>
+      <stop offset="0.7" stop-color="#a970ff" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#a970ff" stop-opacity="0"/>
     </radialGradient>
-    <mask id="mCres" maskContentUnits="userSpaceOnUse">
-      <circle cx="0" cy="0" r="11.5" fill="#ffffff"/>
-      <circle cx="5.2" cy="-0.6" r="10.4" fill="#000000"/>
-    </mask>
+    <filter id="haloGlow" x="-90%" y="-90%" width="280%" height="280%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
   <rect x="0" y="25.5" width="384" height="1" fill="url(#fadeL)"/>
   <rect x="476" y="25.5" width="384" height="1" fill="url(#fadeR)"/>
+  <circle cx="120" cy="20" r="1" fill="#a79fb8"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.1s" repeatCount="indefinite"/></circle>
+  <circle cx="252" cy="32" r="1" fill="#6a607e"><animate attributeName="opacity" values="0.1;0.8;0.1" dur="4.3s" begin="0.8s" repeatCount="indefinite"/></circle>
+  <circle cx="612" cy="31" r="1" fill="#a79fb8"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.7s" begin="1.4s" repeatCount="indefinite"/></circle>
+  <circle cx="752" cy="19" r="1" fill="#6a607e"><animate attributeName="opacity" values="0.1;0.8;0.1" dur="3.7s" begin="2s" repeatCount="indefinite"/></circle>
   <g transform="translate(430,26)">
    <g transform="scale(1.2)">
-    <!-- twin summoning rings -->
-    <circle r="19" fill="none" stroke="#9b5cff" stroke-width="0.95" stroke-dasharray="1.8 4.4" opacity="0.95">
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="44s" repeatCount="indefinite"/>
-    </circle>
-    <circle r="15.2" fill="none" stroke="#7a3fe0" stroke-width="0.8" stroke-dasharray="7 3" opacity="0.8">
-      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="66s" repeatCount="indefinite"/>
-    </circle>
-    <!-- crescent with magenta/violet fringe -->
-    <g mask="url(#mCres)">
-      <rect x="-13" y="-13" width="26" height="26" fill="#ff3bd4" opacity="0.62" transform="translate(-1.1,0)"/>
-      <rect x="-13" y="-13" width="26" height="26" fill="#a970ff" opacity="0.58" transform="translate(1.1,0)"/>
-      <rect x="-13" y="-13" width="26" height="26" fill="#b6aec9"/>
+    <ellipse rx="24" ry="12" fill="url(#haloAura)" transform="rotate(-16)">
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="4.2s" repeatCount="indefinite"/>
+    </ellipse>
+    <g transform="rotate(-16)" filter="url(#haloGlow)">
+      <ellipse rx="21" ry="8" fill="none" stroke="#a970ff" stroke-width="1" stroke-linecap="round" stroke-dasharray="30 7 12 9 24 8" opacity="0.5" transform="translate(0,0.7)">
+        <animate attributeName="opacity" values="0.35;0.65;0.35" dur="4.2s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse rx="21" ry="8" fill="none" stroke="url(#haloSilver)" stroke-width="2.1" stroke-linecap="round" stroke-dasharray="30 7 12 9 24 8">
+        <animate attributeName="opacity" values="0.88;1;0.88" dur="4.2s" repeatCount="indefinite"/>
+      </ellipse>
     </g>
-    <!-- the crimson eye in the hollow -->
-    <g transform="translate(4.4,0.3)">
-      <g>
-        <animateTransform attributeName="transform" type="scale" values="1 1;1 1;1 0.08;1 1;1 1" keyTimes="0;0.80;0.835;0.87;1" dur="7s" repeatCount="indefinite"/>
-        <path d="M -5.6,0 C -3.2,-3.9 3.2,-3.9 5.6,0 C 3.2,3.9 -3.2,3.9 -5.6,0 Z" fill="#0a0810" stroke="#cfc6e0" stroke-width="0.9" stroke-linejoin="round"/>
-        <circle cx="0" cy="0" r="3.5" fill="#ff2b45" opacity="0.28"/>
-        <circle cx="0" cy="0" r="2.6" fill="url(#irisG)"/>
-        <ellipse cx="0" cy="0" rx="0.9" ry="2.35" fill="#08060c"/>
-        <circle cx="-0.9" cy="-0.9" r="0.5" fill="#ffe3e6" opacity="0.9"/>
-      </g>
+    <g filter="url(#haloGlow)" stroke="url(#haloSilver)" stroke-linecap="round">
+      <g transform="translate(19.7,-2.8) rotate(117)"><line x1="-2.4" y1="0" x2="2.4" y2="0" stroke-width="1.7"><animate attributeName="opacity" values="1;0.55;1" dur="3.4s" repeatCount="indefinite"/></line></g>
+      <g transform="translate(-14.0,9.4) rotate(8)"><line x1="-2.1" y1="0" x2="2.1" y2="0" stroke-width="1.6"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.4s" begin="0.9s" repeatCount="indefinite"/></line></g>
+      <g transform="translate(-9.0,-5.3) rotate(-24)"><line x1="-2.6" y1="0" x2="2.6" y2="0" stroke-width="1.8"><animate attributeName="opacity" values="1;0.5;1" dur="3.4s" begin="1.7s" repeatCount="indefinite"/></line></g>
+      <g transform="translate(14.0,-9.4) rotate(8)"><line x1="-1.8" y1="0" x2="1.8" y2="0" stroke-width="1.5"><animate attributeName="opacity" values="0.5;1;0.5" dur="3.4s" begin="2.5s" repeatCount="indefinite"/></line></g>
     </g>
    </g>
   </g>

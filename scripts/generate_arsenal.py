@@ -1,221 +1,130 @@
 #!/usr/bin/env python3
-"""Regenerate arsenal.svg — live repo telemetry board for github.com/nvdlove.
+"""Regenerate arsenal.svg from live GitHub data. Stdlib only.
 
-Stdlib only. Uses GITHUB_TOKEN when present (Actions provides one; locally optional).
-If the API call fails the process exits non-zero and the committed SVG is left untouched.
+Called nightly by .github/workflows to keep the arsenal card in lockstep
+with the repos actually on the account. Design constants here must match
+arsenal.svg exactly.
 """
-from __future__ import annotations
 
 import json
 import os
 import sys
-import urllib.error
+import textwrap
 import urllib.request
-from datetime import datetime, timezone
-from pathlib import Path
-from xml.sax.saxutils import escape
 
 USER = "nvdlove"
 MAX_REPOS = 4
-OUT_PATH = Path(__file__).resolve().parent.parent / "arsenal.svg"
 
-W = 860
-H = 358
+W, H = 860, 358
 PAD = 22
 GAP = 20
-CARD_W = (W - 2 * PAD - GAP) // 2  # 398
-CARD_H = 132
-ROWS_Y = 58
+CARD_W, CARD_H = 398, 132
+ROWS_Y = (58, 206)
 DESC_W = 48
 DESC_LINES = 3
 
-BG = "#07050c"
-CARD_BG = "#0d0917"
-BORDER = "#261b3b"
-CARD_BORDER = "#221837"
-WHITE = "#f0ebf7"
-MUTED = "#a79fb8"
-DIM = "#6a607e"
-ACCENT = "#ff3bd4"
-BODY = "#b0a8c4"
-FONT = "'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace"
-
 LANG_COLORS = {
     "Rust": "#dea584",
-    "C#": "#5ec269",
     "C++": "#f06292",
-    "C": "#9aa0a6",
+    "C#": "#5ec269",
     "Python": "#5a9fd4",
-    "JavaScript": "#f1e05a",
-    "TypeScript": "#5b8fd6",
     "PowerShell": "#6fa8dc",
+    "JavaScript": "#f0dc4e",
     "Node.js": "#8cc84b",
     "Lua": "#4aa3ff",
-    "Go": "#00add8",
-    "HTML": "#e34c26",
-    "Shell": "#89e051",
+    "TypeScript": "#4f9cf5",
+    "Go": "#5cc8e0",
 }
 
+FONT = "'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace"
 
-def fetch_repos() -> list[dict]:
-    url = f"https://api.github.com/users/{USER}/repos?per_page=100&type=owner&sort=pushed"
-    headers = {
+
+def fetch_repos():
+    url = "https://api.github.com/users/{}/repos?per_page=100&sort=pushed".format(USER)
+    req = urllib.request.Request(url, headers={
         "Accept": "application/vnd.github+json",
-        "User-Agent": "nvdlove-arsenal",
-        "X-GitHub-Api-Version": "2022-11-28",
-    }
+        "User-Agent": "{}-arsenal-generator".format(USER),
+    })
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     if token:
-        headers["Authorization"] = f"Bearer {token}"
-    req = urllib.request.Request(url, headers=headers)
+        req.add_header("Authorization", "Bearer " + token)
     try:
         with urllib.request.urlopen(req, timeout=30) as resp:
-            data = json.load(resp)
-    except urllib.error.HTTPError as exc:
-        detail = exc.read().decode("utf-8", "replace")[:300]
-        raise SystemExit(f"arsenal: github api error {exc.code}: {detail}")
-    except urllib.error.URLError as exc:
-        raise SystemExit(f"arsenal: network error: {exc.reason}")
-    if not isinstance(data, list):
-        raise SystemExit("arsenal: unexpected api payload")
-    return data
+            return json.loads(resp.read().decode("utf-8"))
+    except Exception as exc:
+        raise SystemExit("arsenal: failed to fetch repos: {}".format(exc))
 
 
-def wrap(text: str, width: int = DESC_W, max_lines: int = DESC_LINES) -> list[str]:
-    words = text.split()
-    lines: list[str] = []
-    cur = ""
-    for word in words:
-        while len(word) > width:
-            if cur:
-                lines.append(cur)
-                cur = ""
-            lines.append(word[:width])
-            word = word[width:]
-        cand = f"{cur} {word}".strip()
-        if len(cand) <= width:
-            cur = cand
-        else:
-            if cur:
-                lines.append(cur)
-            cur = word
-    if cur:
-        lines.append(cur)
-    if len(lines) > max_lines:
-        lines = lines[:max_lines]
-        lines[-1] = lines[-1][: width - 1].rstrip() + "…"
-    return lines or ["—"]
+def wrap(text, width=DESC_W, lines=DESC_LINES):
+    chunks = textwrap.wrap(text, width=width)[:lines]
+    if not chunks:
+        chunks = [""]
+    joined = " ".join(chunks)
+    if len(chunks) == lines and len(" ".join(textwrap.wrap(text, width=width))) < len(text):
+        chunks[-1] = chunks[-1][: width - 1].rstrip() + "…"
+        joined = " ".join(chunks)
+    return chunks
 
 
-def render(repos: list[dict]) -> str:
-    stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    out: list[str] = []
-    out.append(
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" '
-        f'role="img" aria-label="arsenal — live repository telemetry">'
-    )
-    out.append("  <title>arsenal // live telemetry</title>")
-    out.append("  <defs>")
-    out.append(
-        f'    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">'
-        f'<rect width="4" height="1" fill="#ffffff" opacity="0.022"/></pattern>'
-    )
-    out.append("  </defs>")
-    out.append(f'  <rect width="{W}" height="{H}" rx="12" fill="{BG}"/>')
+def render(repos):
+    today = "LIVE TELEMETRY"
+    parts = []
+    parts.append('<svg xmlns="http://www.w3.org/2000/svg" width="{}" height="{}" viewBox="0 0 {} {}" font-family="{}">'.format(W, H, W, H, FONT))
+    parts.append('  <defs>')
+    parts.append('    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000000" opacity="0.28"/></pattern>')
+    parts.append('    <radialGradient id="vig" cx="0.5" cy="0.42" r="0.85"><stop offset="0.55" stop-color="#07050c" stop-opacity="0"/><stop offset="1" stop-color="#07050c" stop-opacity="0.6"/></radialGradient>')
+    parts.append('  </defs>')
+    parts.append('  <rect width="{}" height="{}" fill="#07050c"/>'.format(W, H))
+    parts.append('  <text x="22" y="34" fill="#ff3bd4" font-size="12" font-weight="bold">// ARSENAL</text>')
+    parts.append('  <text x="838" y="34" fill="#6a607e" font-size="11" text-anchor="end">{}</text>'.format(today))
 
-    # header
-    out.append(
-        f'  <text x="{PAD}" y="32" font-family="{FONT}" font-size="14" font-weight="700" letter-spacing="1.5">'
-        f'<tspan fill="{ACCENT}">//</tspan><tspan fill="{WHITE}"> ARSENAL</tspan></text>'
-    )
-    out.append(
-        f'  <circle cx="{W - PAD - 3}" cy="27" r="3" fill="{ACCENT}">'
-        f'<animate attributeName="opacity" values="1;0.2" keyTimes="0;0.5" dur="1.6s" '
-        f'calcMode="discrete" repeatCount="indefinite"/></circle>'
-    )
-    out.append(
-        f'  <text x="{W - PAD - 15}" y="31" text-anchor="end" font-family="{FONT}" font-size="11" '
-        f'fill="{MUTED}" letter-spacing="1.2">LIVE TELEMETRY · {stamp}</text>'
-    )
-    out.append(f'  <line x1="{PAD}" y1="44" x2="{W - PAD}" y2="44" stroke="#191920" stroke-width="1"/>')
-
-    for i, repo in enumerate(repos):
-        col, row = i % 2, i // 2
+    for i, repo in enumerate(repos[:MAX_REPOS]):
+        col = i % 2
+        row = i // 2
         x = PAD + col * (CARD_W + GAP)
-        y = ROWS_Y + row * (CARD_H + 16)
-        name = repo.get("name") or "unnamed"
-        if len(name) > 24:
-            name = name[:23] + "…"
-        desc = " ".join((repo.get("description") or "—").split())
-        lang = repo.get("language") or "—"
-        stars = int(repo.get("stargazers_count") or 0)
-        dot = LANG_COLORS.get(lang, "#8b949e")
-        pushed = (repo.get("pushed_at") or "")[:10] or "—"
+        y = ROWS_Y[row]
+        name = repo.get("name", "?")
+        lang = repo.get("language") or ""
+        color = LANG_COLORS.get(lang, "#a79fb8")
+        stars = repo.get("stargazers_count", 0)
+        pushed = (repo.get("pushed_at") or "?")[:10]
+        desc = (repo.get("description") or "no telemetry recorded.").strip()
+        lines = wrap(desc)
 
-        out.append(f'  <g transform="translate({x},{y})">')
-        out.append(
-            f'    <rect width="{CARD_W}" height="{CARD_H}" rx="10" fill="{CARD_BG}" '
-            f'stroke="{CARD_BORDER}" stroke-width="1"/>'
-        )
-        # accent tick on top-left of card
-        out.append(f'    <rect x="0" y="18" width="2" height="26" rx="1" fill="{ACCENT}"/>')
-        name_w = len(name) * 9.6
-        out.append(
-            f'    <text x="18" y="30" font-family="{FONT}" font-size="16" font-weight="700" '
-            f'fill="{WHITE}" textLength="{name_w:.1f}" lengthAdjust="spacing">{escape(name)}</text>'
-        )
-        star_fill = ACCENT if stars > 0 else DIM
-        star_num = WHITE if stars > 0 else MUTED
-        out.append(
-            f'    <text x="{CARD_W - 18}" y="29" text-anchor="end" font-family="{FONT}" font-size="13" '
-            f'font-weight="700"><tspan fill="{star_fill}">★</tspan>'
-            f'<tspan fill="{star_num}"> {stars}</tspan></text>'
-        )
-        for li, line in enumerate(wrap(desc)):
-            lw = len(line) * 7.5
-            out.append(
-                f'    <text x="18" y="{54 + li * 17.5:.1f}" font-family="{FONT}" font-size="12.5" '
-                f'fill="{BODY}" textLength="{lw:.1f}" lengthAdjust="spacing">{escape(line)}</text>'
-            )
-        my = CARD_H - 16
-        out.append(f'    <circle cx="22" cy="{my - 4}" r="4" fill="{dot}"/>')
-        out.append(
-            f'    <text x="33" y="{my}" font-family="{FONT}" font-size="12" fill="#d3d3dc" '
-            f'letter-spacing="0.4">{escape(lang)}</text>'
-        )
-        out.append(
-            f'    <text x="{CARD_W - 18}" y="{my}" text-anchor="end" font-family="{FONT}" font-size="11.5" '
-            f'fill="{DIM}">{escape(pushed)}</text>'
-        )
-        out.append("  </g>")
+        parts.append('  <g transform="translate({},{})">'.format(x, y))
+        parts.append('    <rect width="{}" height="{}" fill="#0d0917" stroke="#221837" rx="6"/>'.format(CARD_W, CARD_H))
+        parts.append('    <rect width="{}" height="2.5" fill="{}" rx="1"/>'.format(CARD_W, color))
+        parts.append('    <rect x="14" y="26" width="2" height="26" fill="#ff3bd4"/>')
+        parts.append('    <text x="30" y="47" fill="#f0ebf7" font-size="16" font-weight="bold" textLength="{:.0f}">{}</text>'.format(len(name) * 9.6, name))
+        if stars > 0:
+            parts.append('    <g fill="#f0ebf7" font-size="12">')
+            parts.append('      <text x="378" y="44" text-anchor="end">★ {}</text>'.format(stars))
+            parts.append('      <animate attributeName="opacity" values="1;0.5;1" dur="2.6s" begin="{:.1f}s" repeatCount="indefinite"/>'.format(0.6 * (i % 2)))
+            parts.append('    </g>')
+        ys = (70, 87.5, 105)
+        for li, line in enumerate(lines):
+            parts.append('    <text x="24" y="{}" fill="#b0a8c4" font-size="11" textLength="{:.0f}">{}</text>'.format(ys[li], len(line) * 7.5, line))
+        if lang:
+            parts.append('    <circle cx="26" cy="116" r="3" fill="{}"/>'.format(color))
+            parts.append('    <text x="36" y="120" fill="#a79fb8" font-size="10">{}</text>'.format(lang))
+        parts.append('    <text x="374" y="120" fill="#6a607e" font-size="10" text-anchor="end">pushed {}</text>'.format(pushed))
+        parts.append('  </g>')
 
-    if not repos:
-        out.append(
-            f'  <text x="{W // 2}" y="{H // 2}" text-anchor="middle" font-family="{FONT}" '
-            f'font-size="13" fill="{DIM}">no public nodes</text>'
-        )
-
-    out.append(f'  <rect width="{W}" height="{H}" fill="url(#scan)"/>')
-    out.append(
-        f'  <rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="11.5" fill="none" '
-        f'stroke="{BORDER}" stroke-width="1"/>'
-    )
-    out.append("</svg>")
-    return "\n".join(out) + "\n"
+    parts.append('  <rect width="{}" height="{}" fill="url(#scan)" pointer-events="none"/>'.format(W, H))
+    parts.append('  <rect width="{}" height="{}" fill="url(#vig)" pointer-events="none"/>'.format(W, H))
+    parts.append('  <rect x="0.5" y="0.5" width="{}" height="{}" fill="none" stroke="#261b3b" rx="8"/>'.format(W - 1, H - 1))
+    parts.append('</svg>')
+    return "\n".join(parts) + "\n"
 
 
-def main() -> int:
-    raw = fetch_repos()
-    repos = [r for r in raw if not r.get("fork") and (r.get("name") or "").lower() != USER]
-    repos.sort(key=lambda r: (int(r.get("stargazers_count") or 0), r.get("pushed_at") or ""), reverse=True)
-    repos = repos[:MAX_REPOS]
-    svg = render(repos)
-    OUT_PATH.write_text(svg, encoding="utf-8", newline="\n")
-    print(f"arsenal: wrote {OUT_PATH.name} ({len(svg)} bytes) with {len(repos)} repos")
-    for r in repos:
-        print(f"  - {r['name']} ★{r.get('stargazers_count', 0)} [{r.get('language') or '—'}]")
-    return 0
+def main():
+    repos = [r for r in fetch_repos() if not r.get("fork") and r.get("name") != USER]
+    repos.sort(key=lambda r: (r.get("stargazers_count", 0), r.get("pushed_at") or ""), reverse=True)
+    out = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "arsenal.svg")
+    with open(out, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(render(repos))
+    print("arsenal: wrote {} ({} repos)".format(out, len(repos)))
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    main()
