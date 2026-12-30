@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="324" viewBox="0 0 860 324" role="img" aria-label="phantom terminal boot sequence">
+  <title>phantom@void: ~/uplink</title>
+  <defs>
+    <clipPath id="frame"><rect x="0" y="0" width="860" height="324" rx="12"/></clipPath>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#ffffff" opacity="0.028"/>
+    </pattern>
+    <radialGradient id="vig" cx="50%" cy="45%" r="75%">
+      <stop offset="60%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.55"/>
+    </radialGradient>
+    <clipPath id="clip0">
+      <rect x="32" y="55" width="0" height="22">
+        <animate attributeName="width" values="0.00;0.00;9.00;18.00;27.00;36.00;45.00;54.00;63.00;72.00;0.00" keyTimes="0.00000;0.03667;0.04000;0.04333;0.04667;0.05000;0.05333;0.05667;0.06000;0.06333;0.99667" dur="15.0s" calcMode="discrete" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip1">
+      <rect x="32" y="109" width="0" height="22">
+        <animate attributeName="width" values="0.00;0.00;9.00;18.00;27.00;36.00;45.00;54.00;63.00;72.00;81.00;90.00;99.00;108.00;117.00;126.00;135.00;144.00;153.00;162.00;171.00;0.00" keyTimes="0.00000;0.08533;0.08867;0.09200;0.09533;0.09867;0.10200;0.10533;0.10867;0.11200;0.11533;0.11867;0.12200;0.12533;0.12867;0.13200;0.13533;0.13867;0.14200;0.14533;0.14867;0.99667" dur="15.0s" calcMode="discrete" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip2">
+      <rect x="32" y="163" width="0" height="22">
+        <animate attributeName="width" values="0.00;0.00;9.00;18.00;27.00;36.00;45.00;54.00;63.00;72.00;81.00;90.00;99.00;108.00;117.00;126.00;135.00;144.00;0.00" keyTimes="0.00000;0.17067;0.17400;0.17733;0.18067;0.18400;0.18733;0.19067;0.19400;0.19733;0.20067;0.20400;0.20733;0.21067;0.21400;0.21733;0.22067;0.22400;0.99667" dur="15.0s" calcMode="discrete" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip3">
+      <rect x="32" y="217" width="0" height="22">
+        <animate attributeName="width" values="0.00;0.00;9.00;18.00;27.00;36.00;45.00;54.00;63.00;72.00;81.00;90.00;99.00;108.00;117.00;126.00;135.00;144.00;153.00;162.00;171.00;180.00;189.00;198.00;207.00;216.00;225.00;234.00;0.00" keyTimes="0.00000;0.24600;0.24933;0.25267;0.25600;0.25933;0.26267;0.26600;0.26933;0.27267;0.27600;0.27933;0.28267;0.28600;0.28933;0.29267;0.29600;0.29933;0.30267;0.30600;0.30933;0.31267;0.31600;0.31933;0.32267;0.32600;0.32933;0.33267;0.99667" dur="15.0s" calcMode="discrete" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="860" height="324" fill="#060608"/>
+    <!-- header -->
+    <rect width="860" height="36" fill="#0c0c10"/>
+    <rect y="36" width="860" height="1" fill="#1e1e24"/>
+    <circle cx="24" cy="18" r="5" fill="#ff2f45"/>
+    <circle cx="44" cy="18" r="5" fill="#43434e"/>
+    <circle cx="64" cy="18" r="5" fill="#27272f"/>
+    <text x="430" y="23" text-anchor="middle" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="13" font-weight="700" letter-spacing="0.5">
+      <tspan x="428.6" y="23" fill="#ff2f45" opacity="0.75">phantom@void: ~/uplink</tspan>
+      <tspan x="431.4" y="23" fill="#2df2ff" opacity="0.65">phantom@void: ~/uplink</tspan>
+      <tspan x="430" y="23" fill="#cdcdd7">phantom@void: ~/uplink</tspan>
+    </text>
+    <circle cx="788" cy="18" r="3.5" fill="#ff2f45">
+      <animate attributeName="opacity" values="1;0.15" keyTimes="0;0.5" dur="1.4s" calcMode="discrete" repeatCount="indefinite"/>
+    </circle>
+    <text x="832" y="22" text-anchor="end" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="12" fill="#9a9aa6" letter-spacing="1.5">LIVE</text>
+    <g clip-path="url(#clip0)">
+      <text x="32" y="70" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="72.0" lengthAdjust="spacing"><tspan fill="#ff2f45" font-weight="700">❯</tspan><tspan fill="#e4e4eb" font-weight="700"> whoami</tspan></text>
+    </g>
+    <g clip-path="url(#clip1)">
+      <text x="32" y="124" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="171.0" lengthAdjust="spacing"><tspan fill="#ff2f45" font-weight="700">❯</tspan><tspan fill="#e4e4eb" font-weight="700"> cat /etc/identity</tspan></text>
+    </g>
+    <g clip-path="url(#clip2)">
+      <text x="32" y="178" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="144.0" lengthAdjust="spacing"><tspan fill="#ff2f45" font-weight="700">❯</tspan><tspan fill="#e4e4eb" font-weight="700"> cat /etc/focus</tspan></text>
+    </g>
+    <g clip-path="url(#clip3)">
+      <text x="32" y="232" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="234.0" lengthAdjust="spacing"><tspan fill="#ff2f45" font-weight="700">❯</tspan><tspan fill="#e4e4eb" font-weight="700"> systemctl status phantom</tspan></text>
+    </g>
+    <text x="50" y="94" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="63.0" lengthAdjust="spacing" opacity="0"><tspan fill="#ececf2" font-weight="700">phantom</tspan>
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.00000;0.07400;0.08400;0.94000;0.96333;1.00000" dur="15.0s" repeatCount="indefinite"/>
+    </text>
+    <text x="50" y="148" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="432.0" lengthAdjust="spacing" opacity="0"><tspan fill="#ececf2" font-weight="700">nvdlove</tspan><tspan fill="#b6b6c1" font-weight="400"> :: systems engineer / builder / operator</tspan>
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.00000;0.15933;0.16933;0.94000;0.96333;1.00000" dur="15.0s" repeatCount="indefinite"/>
+    </text>
+    <text x="50" y="202" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="639.0" lengthAdjust="spacing" opacity="0"><tspan fill="#b6b6c1" font-weight="400">systems engineering</tspan><tspan fill="#ff2f45" font-weight="700"> · </tspan><tspan fill="#b6b6c1" font-weight="400">automation</tspan><tspan fill="#ff2f45" font-weight="700"> · </tspan><tspan fill="#b6b6c1" font-weight="400">reverse engineering</tspan><tspan fill="#ff2f45" font-weight="700"> · </tspan><tspan fill="#b6b6c1" font-weight="400">infrastructure</tspan>
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.00000;0.23467;0.24467;0.94000;0.96333;1.00000" dur="15.0s" repeatCount="indefinite"/>
+    </text>
+    <text x="50" y="256" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" textLength="315.0" lengthAdjust="spacing" opacity="0"><tspan fill="#2df2ff" font-weight="700">●</tspan><tspan fill="#ececf2" font-weight="400"> online</tspan><tspan fill="#ff2f45" font-weight="700"> · </tspan><tspan fill="#b6b6c1" font-weight="400">observing</tspan><tspan fill="#ff2f45" font-weight="700"> · </tspan><tspan fill="#b6b6c1" font-weight="400">2 nodes live</tspan>
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.00000;0.34333;0.35333;0.94000;0.96333;1.00000" dur="15.0s" repeatCount="indefinite"/>
+    </text>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.00000;0.35467;0.36267;0.94000;0.96333;1.00000" dur="15.0s" repeatCount="indefinite"/>
+      <text x="32" y="286" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" font-weight="700" fill="#ff2f45">❯</text>
+      <rect x="50" y="272" width="9" height="18" fill="#ececf2">
+        <animate attributeName="opacity" values="1;0" keyTimes="0;0.5" dur="0.9s" calcMode="discrete" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <rect width="860" height="324" fill="url(#scan)"/>
+    <rect width="860" height="324" fill="url(#vig)"/>
+    <rect x="0.5" y="0.5" width="859" height="323" rx="11.5" fill="none" stroke="#1e1e24" stroke-width="1"/>
+  </g>
+</svg>

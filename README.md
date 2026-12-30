@@ -1,22 +1,42 @@
 <p align="center">
   <a href="https://nvd.lol/">
-    <img src="nvd.gif" width="470" alt="nvdlove">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="nvd-dark.gif">
+      <source media="(prefers-color-scheme: light)" srcset="nvd.gif">
+      <img src="nvd.gif" width="470" alt="nvdlove">
+    </picture>
   </a>
 </p>
 
-<h1 align="center">nvdlove</h1>
-
 <p align="center">
-  <code>systems engineering // automation // reverse engineering // infrastructure</code>
+  <sub>TRANSMISSION 001 &nbsp;//&nbsp; PHANTOM ONLINE &nbsp;//&nbsp; 2 NODES</sub>
 </p>
 
 <p align="center">
-  <a href="https://nvd.lol/">nvd.lol</a>
-  &nbsp;•&nbsp;
-  <a href="https://bhboost.com/">bhboost.com</a>
+  <img src="boot.svg" width="860" alt="phantom@void terminal — identity boot sequence">
 </p>
 
----
+<p align="center"><sub>◐ &nbsp;&nbsp; ◑ &nbsp;&nbsp; ◒</sub></p>
+
+<p align="center">
+  <a href="https://github.com/nvdlove?tab=repositories">
+    <img src="arsenal.svg" width="860" alt="arsenal — live repository telemetry">
+  </a>
+</p>
+
+<p align="center">
+  <img src="stack.svg" width="860" alt="stack: Rust, C++, C#, Python, PowerShell, Node.js, Lua">
+</p>
+
+<p align="center">
+  <a href="https://nvd.lol/"><code>❯ open nvd.lol</code></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://bhboost.com/"><code>❯ open bhboost.com</code></a>
+</p>
+
+<details>
+<summary><sub><code>▸ cat /etc/phantom.ini</code></sub></summary>
+<br>
 
 ```ini
 [identity]
@@ -80,6 +100,10 @@ public_nodes = [
 services = 2
 ```
 
+</details>
+
+<p align="center"><sub>◐ &nbsp;&nbsp; ◑ &nbsp;&nbsp; ◒</sub></p>
+
 <p align="center">
-  <sub>build // observe // automate // repeat</sub>
+  <sub>build // observe // automate // repeat.</sub>
 </p>
