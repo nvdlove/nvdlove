@@ -5,7 +5,8 @@
   </defs>
   <rect width="860" height="358" rx="12" fill="#060608"/>
   <text x="22" y="32" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="14" font-weight="700" letter-spacing="1.5"><tspan fill="#ff2f45">//</tspan><tspan fill="#ececf2"> ARSENAL</tspan></text>
-  <text x="838" y="31" text-anchor="end" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" fill="#9a9aa6" letter-spacing="1.2">LIVE TELEMETRY · 2026-12-30</text>
+  <circle cx="835" cy="27" r="3" fill="#ff2f45"><animate attributeName="opacity" values="1;0.2" keyTimes="0;0.5" dur="1.6s" calcMode="discrete" repeatCount="indefinite"/></circle>
+  <text x="823" y="31" text-anchor="end" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" fill="#9a9aa6" letter-spacing="1.2">LIVE TELEMETRY · 2026-12-30</text>
   <line x1="22" y1="44" x2="838" y2="44" stroke="#191920" stroke-width="1"/>
   <g transform="translate(22,58)">
     <rect width="398" height="132" rx="10" fill="#0c0c10" stroke="#1c1c23" stroke-width="1"/>
@@ -34,7 +35,7 @@
     <rect width="398" height="132" rx="10" fill="#0c0c10" stroke="#1c1c23" stroke-width="1"/>
     <rect x="0" y="18" width="2" height="26" rx="1" fill="#ff2f45"/>
     <text x="18" y="30" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="16" font-weight="700" fill="#ececf2" textLength="96.0" lengthAdjust="spacing">proxyforge</text>
-    <text x="380" y="29" text-anchor="end" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="13" font-weight="700"><tspan fill="#ff2f45">★</tspan><tspan fill="#ececf2"> 0</tspan></text>
+    <text x="380" y="29" text-anchor="end" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="13" font-weight="700"><tspan fill="#5e5e69">★</tspan><tspan fill="#9a9aa6"> 0</tspan></text>
     <text x="18" y="54.0" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="12.5" fill="#a9a9b4" textLength="337.5" lengthAdjust="spacing">Harvest public proxies, verify them with real</text>
     <text x="18" y="71.5" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="12.5" fill="#a9a9b4" textLength="352.5" lengthAdjust="spacing">HTTPS checks, and serve them through a rotating</text>
     <text x="18" y="89.0" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="12.5" fill="#a9a9b4" textLength="315.0" lengthAdjust="spacing">local bridge. Rust + tokio, single static…</text>
@@ -46,7 +47,7 @@
     <rect width="398" height="132" rx="10" fill="#0c0c10" stroke="#1c1c23" stroke-width="1"/>
     <rect x="0" y="18" width="2" height="26" rx="1" fill="#ff2f45"/>
     <text x="18" y="30" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="16" font-weight="700" fill="#ececf2" textLength="144.0" lengthAdjust="spacing">sovereign-swarm</text>
-    <text x="380" y="29" text-anchor="end" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="13" font-weight="700"><tspan fill="#ff2f45">★</tspan><tspan fill="#ececf2"> 0</tspan></text>
+    <text x="380" y="29" text-anchor="end" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="13" font-weight="700"><tspan fill="#5e5e69">★</tspan><tspan fill="#9a9aa6"> 0</tspan></text>
     <text x="18" y="54.0" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="12.5" fill="#a9a9b4" textLength="337.5" lengthAdjust="spacing">Windows engine for parallel coding subagents:</text>
     <text x="18" y="71.5" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="12.5" fill="#a9a9b4" textLength="345.0" lengthAdjust="spacing">DAG plans on a bounded worker pool, Job Object</text>
     <text x="18" y="89.0" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="12.5" fill="#a9a9b4" textLength="322.5" lengthAdjust="spacing">sandboxing, git worktrees and an MCP server</text>

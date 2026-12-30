@@ -130,7 +130,12 @@ def render(repos: list[dict]) -> str:
         f'<tspan fill="{RED}">//</tspan><tspan fill="{WHITE}"> ARSENAL</tspan></text>'
     )
     out.append(
-        f'  <text x="{W - PAD}" y="31" text-anchor="end" font-family="{FONT}" font-size="11" '
+        f'  <circle cx="{W - PAD - 3}" cy="27" r="3" fill="{RED}">'
+        f'<animate attributeName="opacity" values="1;0.2" keyTimes="0;0.5" dur="1.6s" '
+        f'calcMode="discrete" repeatCount="indefinite"/></circle>'
+    )
+    out.append(
+        f'  <text x="{W - PAD - 15}" y="31" text-anchor="end" font-family="{FONT}" font-size="11" '
         f'fill="{MUTED}" letter-spacing="1.2">LIVE TELEMETRY · {stamp}</text>'
     )
     out.append(f'  <line x1="{PAD}" y1="44" x2="{W - PAD}" y2="44" stroke="#191920" stroke-width="1"/>')
@@ -160,10 +165,12 @@ def render(repos: list[dict]) -> str:
             f'    <text x="18" y="30" font-family="{FONT}" font-size="16" font-weight="700" '
             f'fill="{WHITE}" textLength="{name_w:.1f}" lengthAdjust="spacing">{escape(name)}</text>'
         )
-        star_txt = f"★ {stars}"
+        star_fill = RED if stars > 0 else DIM
+        star_num = WHITE if stars > 0 else MUTED
         out.append(
             f'    <text x="{CARD_W - 18}" y="29" text-anchor="end" font-family="{FONT}" font-size="13" '
-            f'font-weight="700"><tspan fill="{RED}">★</tspan><tspan fill="{WHITE}"> {stars}</tspan></text>'
+            f'font-weight="700"><tspan fill="{star_fill}">★</tspan>'
+            f'<tspan fill="{star_num}"> {stars}</tspan></text>'
         )
         for li, line in enumerate(wrap(desc)):
             lw = len(line) * 7.5

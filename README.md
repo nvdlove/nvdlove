@@ -3,20 +3,22 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="nvd-dark.gif">
       <source media="(prefers-color-scheme: light)" srcset="nvd.gif">
-      <img src="nvd.gif" width="470" alt="nvdlove">
+      <img src="nvd.gif" width="500" alt="nvdlove">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <sub>TRANSMISSION 001 &nbsp;//&nbsp; PHANTOM ONLINE &nbsp;//&nbsp; 2 NODES</sub>
+  <img src="rail.svg" width="860" alt="TRANSMISSION 001 — PHANTOM ONLINE — 2 NODES">
 </p>
 
 <p align="center">
   <img src="boot.svg" width="860" alt="phantom@void terminal — identity boot sequence">
 </p>
 
-<p align="center"><sub>◐ &nbsp;&nbsp; ◑ &nbsp;&nbsp; ◒</sub></p>
+<p align="center">
+  <img src="divider.svg" width="860" alt="">
+</p>
 
 <p align="center">
   <a href="https://github.com/nvdlove?tab=repositories">
@@ -102,7 +104,9 @@ services = 2
 
 </details>
 
-<p align="center"><sub>◐ &nbsp;&nbsp; ◑ &nbsp;&nbsp; ◒</sub></p>
+<p align="center">
+  <img src="divider.svg" width="860" alt="">
+</p>
 
 <p align="center">
   <sub>build // observe // automate // repeat.</sub>

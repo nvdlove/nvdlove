@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="30" viewBox="0 0 860 30" role="img" aria-label="lunar divider">
+  <title>lunar divider</title>
+  <defs>
+    <linearGradient id="fadeL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2a2a33" stop-opacity="0"/>
+      <stop offset="1" stop-color="#3b3b48"/>
+    </linearGradient>
+    <linearGradient id="fadeR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3b3b48"/>
+      <stop offset="1" stop-color="#2a2a33" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="mWaxC" maskContentUnits="userSpaceOnUse"><circle cx="0" cy="0" r="5" fill="#fff"/><circle cx="-2.8" cy="0" r="4.4" fill="#000"/></mask>
+    <mask id="mWaxH" maskContentUnits="userSpaceOnUse"><circle cx="0" cy="0" r="5" fill="#fff"/><rect x="-6" y="-6" width="6" height="12" fill="#000"/></mask>
+    <mask id="mWanH" maskContentUnits="userSpaceOnUse"><circle cx="0" cy="0" r="5" fill="#fff"/><rect x="0" y="-6" width="6" height="12" fill="#000"/></mask>
+    <mask id="mWanC" maskContentUnits="userSpaceOnUse"><circle cx="0" cy="0" r="5" fill="#fff"/><circle cx="2.8" cy="0" r="4.4" fill="#000"/></mask>
+  </defs>
+  <rect x="0" y="14.5" width="386" height="1" fill="url(#fadeL)"/>
+  <rect x="474" y="14.5" width="386" height="1" fill="url(#fadeR)"/>
+  <g transform="translate(400,15)"><rect x="-6" y="-6" width="12" height="12" fill="#b9b9c4" mask="url(#mWaxC)"/></g>
+  <g transform="translate(415,15)"><rect x="-6" y="-6" width="12" height="12" fill="#b9b9c4" mask="url(#mWaxH)"/></g>
+  <g transform="translate(430,15)"><circle cx="-1.2" cy="0" r="5" fill="#ff2f45" opacity="0.75"/><circle cx="1.2" cy="0" r="5" fill="#2df2ff" opacity="0.7"/><circle cx="0" cy="0" r="5" fill="#ececf2"/></g>
+  <g transform="translate(445,15)"><rect x="-6" y="-6" width="12" height="12" fill="#b9b9c4" mask="url(#mWanH)"/></g>
+  <g transform="translate(460,15)"><rect x="-6" y="-6" width="12" height="12" fill="#b9b9c4" mask="url(#mWanC)"/></g>
+</svg>

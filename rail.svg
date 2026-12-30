@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="38" viewBox="0 0 860 38" role="img" aria-label="TRANSMISSION 001 — PHANTOM ONLINE — 2 NODES">
+  <title>transmission rail</title>
+  <defs>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#ffffff" opacity="0.025"/>
+    </pattern>
+  </defs>
+  <rect width="860" height="38" rx="10" fill="#060608"/>
+  <text x="22" y="24" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="12" font-weight="700" letter-spacing="1.4">
+    <tspan fill="#ff2f45">//</tspan><tspan fill="#ececf2"> TRANSMISSION 001</tspan>
+  </text>
+  <g>
+    <g transform="translate(408.5,19)"><rect x="0" y="-2.52" width="3" height="5.04" rx="1.5" fill="#5d5d68"><animate attributeName="height" values="5.04;12.60;8.10;5.04" dur="1.05s" repeatCount="indefinite"/><animate attributeName="y" values="-2.52;-6.30;-4.05;-2.52" dur="1.05s" repeatCount="indefinite"/></rect></g>
+    <g transform="translate(413.5,19)"><rect x="0" y="-4.95" width="3" height="9.90" rx="1.5" fill="#868692"><animate attributeName="height" values="9.90;5.40;15.30;9.90" dur="1.27s" repeatCount="indefinite"/><animate attributeName="y" values="-4.95;-2.70;-7.65;-4.95" dur="1.27s" repeatCount="indefinite"/></rect></g>
+    <g transform="translate(418.5,19)"><rect x="0" y="-7.38" width="3" height="14.76" rx="1.5" fill="#5d5d68"><animate attributeName="height" values="14.76;9.00;5.40;14.76" dur="1.49s" repeatCount="indefinite"/><animate attributeName="y" values="-7.38;-4.50;-2.70;-7.38" dur="1.49s" repeatCount="indefinite"/></rect></g>
+    <g transform="translate(423.5,19)"><rect x="0" y="-4.05" width="3" height="8.10" rx="1.5" fill="#2df2ff"><animate attributeName="height" values="8.10;17.10;10.80;8.10" dur="1.05s" repeatCount="indefinite"/><animate attributeName="y" values="-4.05;-8.55;-5.40;-4.05" dur="1.05s" repeatCount="indefinite"/></rect></g>
+    <g transform="translate(428.5,19)"><rect x="0" y="-9.00" width="3" height="18.00" rx="1.5" fill="#e6e6ec"><animate attributeName="height" values="18.00;7.56;12.96;18.00" dur="1.27s" repeatCount="indefinite"/><animate attributeName="y" values="-9.00;-3.78;-6.48;-9.00" dur="1.27s" repeatCount="indefinite"/></rect></g>
+    <g transform="translate(433.5,19)"><rect x="0" y="-5.76" width="3" height="11.52" rx="1.5" fill="#ff2f45"><animate attributeName="height" values="11.52;18.00;6.30;11.52" dur="1.49s" repeatCount="indefinite"/><animate attributeName="y" values="-5.76;-9.00;-3.15;-5.76" dur="1.49s" repeatCount="indefinite"/></rect></g>
+    <g transform="translate(438.5,19)"><rect x="0" y="-3.24" width="3" height="6.48" rx="1.5" fill="#5d5d68"><animate attributeName="height" values="6.48;14.40;9.90;6.48" dur="1.05s" repeatCount="indefinite"/><animate attributeName="y" values="-3.24;-7.20;-4.95;-3.24" dur="1.05s" repeatCount="indefinite"/></rect></g>
+    <g transform="translate(443.5,19)"><rect x="0" y="-6.48" width="3" height="12.96" rx="1.5" fill="#868692"><animate attributeName="height" values="12.96;6.30;18.00;12.96" dur="1.27s" repeatCount="indefinite"/><animate attributeName="y" values="-6.48;-3.15;-9.00;-6.48" dur="1.27s" repeatCount="indefinite"/></rect></g>
+    <g transform="translate(448.5,19)"><rect x="0" y="-4.50" width="3" height="9.00" rx="1.5" fill="#5d5d68"><animate attributeName="height" values="9.00;16.20;5.04;9.00" dur="1.49s" repeatCount="indefinite"/><animate attributeName="y" values="-4.50;-8.10;-2.52;-4.50" dur="1.49s" repeatCount="indefinite"/></rect></g>
+  </g>
+  <text x="838" y="24" text-anchor="end" font-family="'Cascadia Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="12" letter-spacing="1.2">
+    <tspan fill="#d6d6df" font-weight="700">PHANTOM ONLINE</tspan><tspan fill="#ff2f45">  ·  </tspan><tspan fill="#9a9aa6">2 NODES</tspan>
+  </text>
+  <rect width="860" height="38" fill="url(#scan)"/>
+  <rect x="0.5" y="0.5" width="859" height="37" rx="9.5" fill="none" stroke="#1e1e24" stroke-width="1"/>
+</svg>
